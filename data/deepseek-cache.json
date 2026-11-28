@@ -9279,17 +9279,17 @@
     },
     "repo:mjmirza/app-store-compliance": {
       "type": "repo-insight",
-      "hash": "e744f8996356687982086345",
+      "hash": "680bfe51d75f346063c991b9",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-11-26T22:22:18.978Z",
+      "generatedAt": "2026-11-28T22:22:11.499Z",
       "value": {
-        "summaryZh": "面向移动应用上架合规的开源作战手册与提交前守卫。收录125种已记录的App Store与Google Play拒审模式及修复方法，覆盖隐私清单、Data safety检查，并跟踪117项监管截止日期（欧盟AI法案、DSA、COPPA、年龄法规等）。配套AI编码代理技能，可自动检查项目。适合独立开发者、移动团队与合规负责人，在提交前规避常见拒审风险。",
+        "summaryZh": "这是一个开源的应用商店合规手册与提交前自查工具：收录 128 种有据可查的 App Store 与 Google Play 拒审模式及对应修复方法，协助核对隐私清单与 Data safety 声明，并追踪 117 项监管截止日期（欧盟 AI Act、DSA、COPPA 及各地年龄法规）。仓库以 Shell 脚本形式提供，另附可供 AI coding agent 调用的 skill，适合独立开发者、移动端小团队和合规负责人，在上架前快速排查风险，避免反复被拒。",
         "scenarios": [
-          "独立开发者在提交iOS或Android应用前，用守卫脚本扫描隐私清单、权限声明与元数据，提前修复常见拒审项。",
-          "移动团队将合规检查接入CI，在每次发版前自动核对125种拒审模式与117项法规截止日期。",
-          "合规负责人借助AI编码代理技能，快速生成Data safety表单与欧盟AI法案、COPPA等适用性评估。"
+          "独立开发者在上架 App Store 前，用拒审模式清单逐条自查，降低被拒与返工概率。",
+          "团队填写隐私清单和 Google Play Data safety 表单时，核对声明与实际数据收集行为是否一致。",
+          "产品面向欧盟或美国未成年人市场时，检索适用法规和临近的合规截止日期，提前安排改造排期。"
         ],
-        "agentInstallPrompt": "请在当前项目根目录执行：克隆 https://github.com/mjmirza/app-store-compliance 到临时目录，阅读其README与playbook，识别本项目是iOS、Android还是跨平台；然后按仓库提供的守卫流程逐项检查隐私清单、权限用途描述、Data safety声明与元数据，列出命中的拒审模式、对应修复建议和涉及的监管截止日期；最后生成一份提交前合规报告，不要修改业务代码，所有改动先以补丁形式展示。"
+        "agentInstallPrompt": "请把 https://github.com/mjmirza/app-store-compliance 克隆到本地，阅读 README 和 skill 说明，确认 Shell 依赖，并跑一次仓库自带的检查脚本。然后根据我的项目情况（iOS/Android、是否含 AI 功能、是否面向儿童或欧盟用户）筛选出适用的拒审模式和监管截止日期，输出一份提交前自查清单，逐项列出需要在代码、隐私声明和商店后台补充的内容。"
       }
     },
     "repo:XiaoYouChR/Ghost-Downloader-3": {
@@ -9380,6 +9380,21 @@
           "订阅与试用管理：到期前登录各家 SaaS 站点取消试用或降级套餐，每一步真实操作前逐条向你请求确认。"
         ],
         "agentInstallPrompt": "请帮我在本地跑通 n8n-io/nod：先 git clone 仓库并进入目录，按 README 用 pnpm（或 npm）安装依赖，复制 .env.example 为 .env；然后询问我用哪家模型，由我自己填写 API Key，不要把密钥贴进对话。接着启动开发服务器并打开本地界面，创建第一个任务「检查一封逾期发票并起草催款邮件」。全程只生成草稿，遇到发送邮件、取消订阅、付款等真实操作必须先停下来让我确认。最后把启动命令、配置文件位置和踩到的坑写成简短的 README 备注。"
+      }
+    },
+    "repo:obsidianmd/obsidian-skills": {
+      "type": "repo-insight",
+      "hash": "178cb8ed2b21b56ecc8a78b6",
+      "model": "deepseek-v4-flash",
+      "generatedAt": "2026-11-28T22:22:16.020Z",
+      "value": {
+        "summaryZh": "Obsidian 官方发布的 Agent 技能库，用 Shell 脚本和技能说明文件教 AI 编程助手正确读写 Obsidian 仓库及其开放格式：Markdown 笔记、Bases 数据库视图与 JSON Canvas 白板。它把「如何安全操作 Obsidian 文件结构」整理成可复用技能包，避免 Agent 破坏双链、Frontmatter 属性与画布语法。适合重度使用 Obsidian 的知识管理者、写作者，以及想把自动化流程接入个人知识库的开发者。",
+        "scenarios": [
+          "让 AI 助手按规范批量创建、重命名和整理 Obsidian 笔记，自动补齐 Frontmatter 与双向链接，保持仓库结构整洁。",
+          "基于 Bases 生成或维护结构化数据视图，用自然语言让 Agent 查询、汇总并更新笔记中的表格化信息。",
+          "自动生成和修改 JSON Canvas 白板，把散落的笔记、任务和想法整理成可视化思维导图或项目看板。"
+        ],
+        "agentInstallPrompt": "请在这个工作区安装并试跑 GitHub 仓库 obsidianmd/obsidian-skills：先 git clone https://github.com/obsidianmd/obsidian-skills 到临时目录，阅读 README 与所有 SKILL.md，弄清它支持哪些 Obsidian 与开放格式（Markdown、Bases、JSON Canvas）操作；然后把技能文件按仓库说明安装到当前 agent 的技能目录（如 .claude/skills），保持原有目录结构。接着新建一个测试用 Obsidian 库目录，按技能规范创建一篇带 Frontmatter 和双链的 Markdown 笔记、一个 Bases 视图文件和一个 JSON Canvas 白板，验证格式合法，最后汇报安装路径、可用技能清单和试跑结果。"
       }
     }
   }
