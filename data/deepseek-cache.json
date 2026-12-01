@@ -243,17 +243,17 @@
     },
     "repo:garrytan/gstack": {
       "type": "repo-insight",
-      "hash": "a23717744bdfd102f2c27d81",
+      "hash": "03015800de5f4fdea1114c62",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-05-26T04:48:14.013Z",
+      "generatedAt": "2026-12-01T22:00:22.889Z",
       "value": {
-        "summaryZh": "gstack 是知名投资人 Garry Tan 为 Claude Code 定制的 23 个意见性工具集合，模拟 CEO、设计师、工程经理、发布经理、文档工程师和 QA 等角色。每个工具都封装了特定角色视角下的 prompt，能直接与 Claude Code 交互，帮助开发者快速完成从项目规划、设计评审、任务分解到发布管理和质量检查的全流程。亮点在于将 AI 代理的隐性知识显性化为可复用的提示模板，适合希望利用 Claude Code 进行结构化、角色化协作开发的前端、全栈或 AI 应用开发者。",
+        "summaryZh": "gstack 是一套面向 Claude Code 等编码代理的交付保障工具集，用 TypeScript 实现。它把代码评审、QA 检查、危险命令拦截和带证据的 PR 流程打包成可复用工作流，让代理写出的代码在合并前经过结构化验证。亮点是让 PR 自带可追溯证据，降低人工复核成本，适合已在团队中推行 AI 编码、又需要可控质量闸门的工程团队与独立开发者。",
         "scenarios": [
-          "使用 CEO 工具进行产品方向与优先级决策，快速获得高层视角的 roadmap 建议。",
-          "通过工程经理工具将大型功能拆解为可执行的任务列表，并分配预估工时。",
-          "调用 QA 工具生成测试用例并执行端到端回归测试，减少人工审查负担。"
+          "在 Claude Code 完成功能开发后，自动执行评审与 QA 清单，生成附带测试证据的 PR 描述。",
+          "为编码代理配置破坏性命令守卫，在运行 rm -rf、强制推送等高风险操作前先拦截确认。",
+          "团队统一 AI 生成代码的合并门槛，用可追溯证据完成 Code Review 与合规留痕。"
         ],
-        "agentInstallPrompt": "首先确保已安装 Node.js 18+ 和 Git。然后安装 Claude Code CLI：npm install -g @anthropic-ai/claude-code。接着克隆本仓库：git clone https://github.com/garrytan/gstack.git && cd gstack。运行 claude-code 进入交互模式，输入 /load 加载感兴趣的 tool 文件（路径在 tools/ 文件夹下），例如 /load tools/ceo.md。也可以批量加载后与 Claude 对话，按 Ctrl+C 退出。如果需要测试，直接输入你的问题，Claude 会根据已加载的工具角色进行回答。"
+        "agentInstallPrompt": "请把 https://github.com/garrytan/gstack 克隆到本地，阅读 README 与 package.json，确认 Node/TypeScript 版本和包管理器；安装依赖并完成构建。然后按文档把代码评审、QA 检查、危险命令守卫和 PR 证据生成接入当前项目（优先适配 Claude Code 配置）。最后选一个很小的改动试跑完整流程，报告实际执行的命令、生成的报告与证据路径、以及遇到的报错和修复方式；不要改动无关文件。"
       }
     },
     "repo:tinyhumansai/openhuman": {
@@ -753,17 +753,17 @@
     },
     "repo:koala73/worldmonitor": {
       "type": "repo-insight",
-      "hash": "305bd82b0909630c30d876dc",
+      "hash": "1102ce1e9fafc1931480a7da",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-05-26T04:51:47.844Z",
+      "generatedAt": "2026-12-01T22:00:28.027Z",
       "value": {
-        "summaryZh": "WorldMonitor是一个基于TypeScript构建的实时全球情报仪表盘，利用AI技术聚合新闻、监控地缘政治动态并跟踪关键基础设施，为用户提供统一态势感知界面。其亮点在于实时数据流处理与智能分析能力，适合研究人员、分析师、企业战略团队及对全球事件保持关注的个人使用。",
+        "summaryZh": "WorldMonitor 是一个开源的实时全球情报仪表盘，附带 REST API 与 MCP 服务器，聚合地缘政治、冲突事件、航运咽喉要道、市场行情与国家风险等多源实时数据。项目以 TypeScript 编写，既可作为 Web 面板直接浏览态势，也可通过 REST 接口或 MCP 协议接入自有系统与 AI Agent，把全球风险信号转化为可查询、可编排的结构化信息。适合情报分析师、供应链与风控团队、OSINT 研究者以及需要给智能体补充实时世界状态数据的开发者。",
         "scenarios": [
-          "政治与安全分析师实时监控全球冲突、选举及政策变动，快速获取关键情报。",
-          "企业风险管理团队通过地缘政治事件追踪供应链中断、制裁影响。",
-          "个人用户定制新闻源与监控区域，获取即时更新的全球热点摘要。"
+          "安全与风控团队每日浏览仪表盘，跟踪重点国家风险等级、冲突热点与市场异动，形成晨会态势简报。",
+          "供应链或航运企业通过 REST API 拉取咽喉要道与航线相关数据，接入内部预警系统，评估运输中断风险。",
+          "开发者将 MCP 服务器接入 AI Agent，让模型在回答地缘政治或宏观问题时实时查询最新事件与指标，而非依赖过时训练数据。"
         ],
-        "agentInstallPrompt": "克隆仓库：git clone https://github.com/koala73/worldmonitor.git && cd worldmonitor。安装依赖：npm install。启动开发服务器：npm run dev（若自定义端口，添加-- --port参数）。如需生产构建：npm run build；预览构建输出：npm run preview。确保已安装Node.js >= 16。"
+        "agentInstallPrompt": "请帮我本地跑通 koala73/worldmonitor 这个开源项目：先 git clone https://github.com/koala73/worldmonitor 并进入目录，阅读 README 确认它使用的包管理器（pnpm/npm/yarn）与 Node 版本要求，然后安装依赖。检查是否存在 .env.example，若有则复制为 .env 并列出所有必填的环境变量与外部 API Key，逐项告诉我需要去哪里申请、哪些可以先留空。优先以开发模式启动 Web 仪表盘，确认首页能正常加载并展示数据；随后验证 REST API 的健康检查或示例端点，说明默认端口与请求示例。最后说明如何启用或连接 MCP 服务器，并给出一个把它接入 AI Agent 的最小配置示例。每一步都请说明你执行的命令和输出中需要关注的关键信息，遇到报错先诊断原因再给修复方案。"
       }
     },
     "repo:rtk-ai/rtk": {
@@ -4023,17 +4023,17 @@
     },
     "repo:firecrawl/firecrawl": {
       "type": "repo-insight",
-      "hash": "48f0221ccef781b7a938f89c",
+      "hash": "2d08353bc60d9c1d34d24426",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-11-22T22:23:05.071Z",
+      "generatedAt": "2026-12-01T22:00:15.112Z",
       "value": {
-        "summaryZh": "Firecrawl 是面向 AI Agent 的知识基础设施，通过统一 API 提供网页搜索、抓取与内容提取，可将页面转换为干净的 Markdown 或结构化数据，并应对动态渲染等复杂场景。项目以 TypeScript 实现，强调开箱即用与可扩展，适合构建 RAG、研究助手、竞品监控和自动化采集流程的开发者、数据团队与 AI 应用团队。",
+        "summaryZh": "Firecrawl 是面向 AI Agent 的开源网页知识基础设施，可将网页抓取、整站爬取与搜索内容转为干净 Markdown/结构化数据，支持 JS 渲染、自托管及 SDK/API 接入，并可连接 Alexandria 知识库。它适合构建 RAG、智能体联网检索与数据采集管道的开发者，也适合需要稳定把 Web 内容喂给大模型的应用团队。",
         "scenarios": [
-          "为 RAG 或企业知识库批量抓取网站内容并转为 Markdown，清洗后入库。",
-          "为 AI Agent 增加实时网页搜索与页面读取能力，用于研究分析、问答和事实核查。",
-          "定时监控竞品、价格或公告页面，抓取结构化数据并触发告警或生成报表。"
+          "为 RAG/知识库批量抓取文档站点，转为 Markdown 并清洗后入库。",
+          "让 AI Agent 实时搜索和读取网页，完成竞品调研、资料汇总与引用。",
+          "自托管爬虫服务，按计划采集结构化网页数据并对接内部数据管道。"
         ],
-        "agentInstallPrompt": "请在当前项目环境中安装并试跑 Firecrawl：先克隆 https://github.com/firecrawl/firecrawl，阅读 README 和示例，确认 Node/TypeScript 版本与依赖要求；安装依赖并配置 FIRECRAWL_API_KEY，优先使用官方云端 API 跑通最小示例。写一个脚本：搜索一个关键词，抓取其中一个 URL，输出页面 Markdown 前 500 字；最后给出运行命令、环境变量说明和常见报错排查。不要修改无关文件。"
+        "agentInstallPrompt": "请在本地克隆 https://github.com/firecrawl/firecrawl，先阅读 README 的 Self-hosting/Quickstart 与 SDK 文档，确认 Node.js、Docker 等依赖；用 Docker Compose 启动服务并按需配置 .env（API 地址/密钥）；安装官方 JavaScript 或 Python SDK，编写最小脚本抓取 https://example.com 并输出 Markdown；运行验证后，报告服务地址、安装命令、测试结果与常见报错。"
       }
     },
     "repo:vitali87/code-graph-rag": {
@@ -8183,17 +8183,18 @@
     },
     "repo:AgriciDaniel/claude-seo": {
       "type": "repo-insight",
-      "hash": "0e2eb9d032ffab93d0909f09",
+      "hash": "3e046e24310d5f09f4734079",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-10-25T22:03:52.761Z",
+      "generatedAt": "2026-12-01T22:00:18.407Z",
       "value": {
-        "summaryZh": "claude-seo 是面向 Claude Code 的通用 SEO 技能包，将 SEO 工作拆分为 26 个子技能和 19 个子代理，覆盖技术 SEO、E-E-A-T、结构化数据、GEO/AEO、智能体可读性（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链、本地 SEO、电商、国际 SEO，以及 Google API 接入与 PDF/Excel 报告输出。项目以 Python 实现，并提供 9 个可选扩展以接入实时 SEO 数据。适合 SEO 顾问、增长与内容团队、独立开发者，以及希望把审计与优化流程自动化的技术营销人员，让 Claude Code 直接承担从诊断、生成方案到产出报告的完整链路。",
+        "summaryZh": "claude-seo 是一个面向 Claude Code 的通用 SEO 技能包，用 Python 编写，把 SEO 工作拆成 29 个子技能与 20 个子代理，覆盖技术 SEO、E-E-A-T 内容质量、结构化数据、GEO/AEO 生成式引擎优化、代理可读性（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链、本地 SEO、电商与国际 SEO，并支持调用 Google API 产出 PDF/HTML/Excel 报告，另有 11 个可选扩展接入实时 SEO 数据。亮点是把零散 SEO 流程标准化为可被 AI 代理直接调用的模块，适合 SEO 顾问、站长、增长与内容团队以及做 GEO 探索的开发者。",
         "scenarios": [
-          "对网站做技术 SEO 全量审计：抓取页面结构、检查索引与规范化、发现 404/重定向链、生成优先级修复清单与 PDF 报告。",
-          "为内容页批量生成并校验 E-E-A-T 与结构化数据方案，同时优化 GEO/AEO 表现，让页面更易被 AI 搜索与智能体引用。",
-          "新站点或跨境独立站上线前检查：配置 llms.txt、WebMCP 与智能体可读性，结合本地 SEO、电商与国际 SEO 子技能输出上线检查表。"
+          "对现有站点做一次完整技术 SEO 审计，输出结构化数据、llms.txt 与代理可浏览性问题的修复清单和 Excel 报告",
+          "为内容团队批量评估页面 E-E-A-T 质量并生成改写建议，同时校验 schema 标记是否符合规范",
+          "面向 AI 搜索优化落地 GEO/AEO 策略，检查站点在生成式引擎与 AI 代理抓取场景下的可发现性",
+          "跨境电商或多语言站点开展国际 SEO 诊断，结合本地 SEO 与 Google API 数据输出分区域报告"
         ],
-        "agentInstallPrompt": "请在本地克隆 https://github.com/AgriciDaniel/claude-seo 并完成试跑：先阅读 README，确认 Python 版本与依赖，创建独立虚拟环境并安装依赖；将该技能包按文档接入 Claude Code（配置 skills 与 sub-agents 目录）；只启用必要扩展，避免泄露 API Key，密钥通过环境变量注入。随后用一个小型公开站点跑一次只读技术 SEO 审计，输出发现的问题分级清单，并说明每个子技能/子代理的调用方式与可复用命令，全程不要修改目标站点。"
+        "agentInstallPrompt": "请在本地克隆 https://github.com/AgriciDaniel/claude-seo ，先阅读 README 与目录结构，确认技能与子代理的注册方式；按文档把技能安装到我的 Claude Code 环境并验证可用。随后以 example.com 为样例目标，运行一次只读的技术 SEO 与代理可读性检查，汇总结构化数据、llms.txt、Lighthouse Agentic Browsing 相关问题，生成中文摘要报告；不要执行任何写操作或调用需付费的 API，缺失凭证时跳过并注明。"
       }
     },
     "repo:elayadesign/ai-design-skills": {
