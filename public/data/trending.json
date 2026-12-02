@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-01T22:00:29.701Z",
+    "generatedAt": "2026-12-02T22:02:39.283Z",
     "source": "github-trending-search-ai-news-radar",
     "timezone": "Asia/Shanghai",
     "refreshPolicy": "Local launchd: 06:00 fetch, 07:00 publish to GitHub and EdgeOne",
     "deepseek": {
       "enabled": true,
       "model": "deepseek-v4-flash",
-      "generated": 4,
-      "reused": 67,
+      "generated": 3,
+      "reused": 68,
       "failed": 0,
       "cacheEntries": 626
     }
@@ -26,9 +26,9 @@
           "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 31593,
-          "forks": 3206,
-          "today": "1,590 stars today",
+          "stars": 33054,
+          "forks": 3303,
+          "today": "1,593 stars today",
           "summaryZh": "Claude-BugHunter 是一个面向 Claude Code 的漏洞赏金与外部红队技能包，内含 85 个技能、16 个斜杠命令，并整理了 681 条已公开披露报告的漏洞模式，覆盖 24 类核心漏洞，另附企业身份与基础设施攻击矩阵。它把零散的实战经验固化为结构化、可被调用的知识，让 AI 代理在授权测试中快速定位可疑攻击面并给出可验证的复现思路。适合渗透测试工程师、SRC 赏金猎人、安全研究人员，以及希望把安全能力接入 AI 工作流的团队。",
           "scenarios": [
             "在获得书面授权的 SRC 或众测项目中，用它将目标资产快速映射到 24 类漏洞模式，生成优先排查清单与验证步骤。",
@@ -45,9 +45,9 @@
           "desc": "An agentic skills framework & software development methodology that works.",
           "lang": "Shell",
           "langColor": "#89e051",
-          "stars": 330507,
-          "forks": 29593,
-          "today": "1,020 stars today",
+          "stars": 331361,
+          "forks": 29652,
+          "today": "975 stars today",
           "summaryZh": "本项目提供了一个基于代理技能框架的软件开发方法论，旨在提升开发效率和协作能力。其核心亮点是定义了一套可组合的技能模块，让AI代理能够自主执行复杂任务，如代码生成、测试、部署等。通过声明式配置和工作流编排，降低人工干预成本。适合希望探索AI辅助编程、自动化工作流的开发团队和个人，特别是对敏捷开发和质量保障有较高要求的场景。",
           "scenarios": [
             "自动化代码审查与重构：利用代理技能自动识别代码问题并生成修复建议。",
@@ -64,9 +64,9 @@
           "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 69378,
-          "forks": 6519,
-          "today": "617 stars today",
+          "stars": 69917,
+          "forks": 6558,
+          "today": "578 stars today",
           "summaryZh": "CLI-Anything 是香港大学团队推出的开源工具，旨在为任意软件生成命令行接口（CLI），使其原生兼容AI代理调用。核心亮点是无需修改软件源码，通过描述文件自动生成CLI，支持集成LLM代理、自动化脚本和智能工作流。适合AI开发者、DevOps工程师、以及需要将传统GUI或复杂工具接入AI系统的用户。项目提供在线CLI Hub仓库，共享社区预制的软件接口。",
           "scenarios": [
             "为没有命令行的设计软件（如Figma）生成CLI，让AI代理直接操作图层和导出",
@@ -83,9 +83,9 @@
           "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 74247,
-          "forks": 9850,
-          "today": "696 stars today",
+          "stars": 74774,
+          "forks": 9910,
+          "today": "557 stars today",
           "summaryZh": "MiniMind 是一个面向学习与低成本实验的开源大模型训练项目，用 Python 实现从零预训练、SFT、LoRA、DPO 到蒸馏的完整流程，可在约两小时内训练出 64M 参数的小型语言模型。它代码精简、依赖清晰、显存门槛低，强调可复现与端到端动手实践，适合想理解 LLM 原理的学生、算法工程师和独立开发者作为教学与原型验证起点。",
           "scenarios": [
             "教学与自学复现：按项目流程从数据准备、预训练到指令微调，完整理解小语言模型的训练链路。",
@@ -102,9 +102,9 @@
           "desc": "Cursor plugin specification and official plugins",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 20828,
-          "forks": 2476,
-          "today": "231 stars today",
+          "stars": 21056,
+          "forks": 2505,
+          "today": "232 stars today",
           "summaryZh": "Cursor 插件规范与官方插件仓库，为开发者提供插件开发指南和参考实现。亮点包括完整的插件规范文档、多种官方插件示例（如代码检查、自定义 AI 命令等），帮助快速理解插件架构并上手开发。适合希望定制 Cursor 编辑器功能、集成外部服务或贡献插件生态的开发者。",
           "scenarios": [
             "企业开发团队统一代码规范，通过 Cursor 插件集成自定义 lint 规则或代码格式化工具。",
@@ -121,9 +121,9 @@
           "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 214442,
-          "forks": 11425,
-          "today": "814 stars today",
+          "stars": 215320,
+          "forks": 11480,
+          "today": "842 stars today",
           "summaryZh": "Firecrawl 是面向 AI Agent 的开源网页知识基础设施，可将网页抓取、整站爬取与搜索内容转为干净 Markdown/结构化数据，支持 JS 渲染、自托管及 SDK/API 接入，并可连接 Alexandria 知识库。它适合构建 RAG、智能体联网检索与数据采集管道的开发者，也适合需要稳定把 Web 内容喂给大模型的应用团队。",
           "scenarios": [
             "为 RAG/知识库批量抓取文档站点，转为 Markdown 并清洗后入库。",
@@ -140,9 +140,9 @@
           "desc": "The official NGINX Open Source repository.",
           "lang": "C",
           "langColor": "#555555",
-          "stars": 34131,
-          "forks": 8687,
-          "today": "145 stars today",
+          "stars": 34255,
+          "forks": 8691,
+          "today": "130 stars today",
           "summaryZh": "NGINX 官方开源仓库，用 C 编写的高性能 HTTP 服务器、反向代理及邮件代理。以事件驱动、非阻塞架构著称，占用极低内存即可承载高并发连接，支持静态资源服务、TLS 终止、七层负载均衡、缓存、限流与 gzip 压缩，并可通过模块机制扩展功能。代码结构清晰，是学习高性能网络编程的经典范本。适合运维、后端与 SRE 搭建生产级 Web 入口或 API 网关。",
           "scenarios": [
             "搭建静态站点或前端 SPA 托管，配合 TLS 证书、压缩与缓存头做生产级 Web 入口。",
@@ -159,9 +159,9 @@
           "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
           "lang": "C++",
           "langColor": "#f34b7d",
-          "stars": 13454,
-          "forks": 4021,
-          "today": "165 stars today",
+          "stars": 13598,
+          "forks": 4040,
+          "today": "157 stars today",
           "summaryZh": "OpenVINO 是英特尔主导的开源 AI 推理优化与部署工具包，提供模型转换、图优化、量化压缩和跨 CPU、GPU、NPU 的统一运行时，支持 ONNX、PyTorch、TensorFlow 等模型接入。亮点是推理性能优化、异构硬件调度和较完善的示例工具链。适合需要在边缘或服务器上落地计算机视觉、生成式 AI 推理的 C++/Python 开发者与 MLOps 团队。",
           "scenarios": [
             "在 x86/ARM 边缘设备上部署计算机视觉模型，并利用 CPU、GPU、NPU 进行低延迟推理。",
@@ -175,19 +175,19 @@
           "owner": "cathrynlavery",
           "repo": "diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
-          "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "lang": "HTML",
           "langColor": "#e34c26",
-          "stars": 77110,
-          "forks": 5380,
-          "today": "893 stars today",
-          "summaryZh": "这是一个面向 AI 编码工具编辑图表排版技能包，支持 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 与 Pi。它提供 52 种图表类型，输出自包含 HTML + SVG，可直接在浏览器打开或嵌入文档，无需外部依赖。设计风格强调编辑级排版：克制配色、清晰层级、无阴影、拒绝 Mermaid 式粗糙自动图。适合技术写作者、产品经理、架构师和需要频繁产出高质量示意图的开发者，尤其适合已在 AI 编程助手里工作、希望一句话生成可交付图表的人。",
+          "stars": 77831,
+          "forks": 5423,
+          "today": "807 stars today",
+          "summaryZh": "这是一个面向 AI 编程助手的图表设计技能包，为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi 等工具提供 54 种编辑风格图表规范。它直接产出自包含的 HTML + SVG，不依赖外部库，也不要阴影等装饰，刻意避开 Mermaid 默认样式带来的粗糙感。适合需要在文档、博客、技术方案中快速生成克制、专业排版图表的开发者与写作者。",
           "scenarios": [
-            "为技术博客或架构文档快速生成风格统一的流程图、时序图和系统拓扑图",
-            "在 Claude Code 或 Cursor 中让 AI 根据需求直接产出可交付的 HTML/SVG 图表并嵌入项目文档",
-            "产品经理整理需求说明时批量生成结构清晰、排版克制的业务流程图与关系图"
+            "在 README 或技术博客中插入架构图、流程图时，用它替代手写 SVG，并避开 Mermaid 默认样式。",
+            "为团队统一文档配图风格，让不同 AI agent 批量产出排版一致、无多余装饰的图示。",
+            "制作方案汇报或白皮书时，生成可直接嵌入网页、无需外部依赖的自包含 HTML 图表。"
           ],
-          "agentInstallPrompt": "请在当前工作区安装并试跑 cathrynlavery/diagram-design：先克隆 https://github.com/cathrynlavery/diagram-design 到临时目录，阅读 README，确认它作为技能/提示包如何接入当前 AI 编码工具（如 Claude Code、Cursor 或 Copilot）。然后按文档把技能文件放入正确位置，保持原有目录结构。接着用它生成一个示例：一张展示“客户端 → API 网关 → 服务 → 数据库”的系统架构图，输出为自包含 HTML + SVG，风格遵循项目规范（编辑级排版、无阴影、不使用 Mermaid）。最后在浏览器打开验证渲染效果，并向我汇报安装路径、改动文件和示例文件位置。"
+          "agentInstallPrompt": "请将 https://github.com/cathrynlavery/diagram-design 克隆到本地，先完整阅读 README 和目录结构，确认它作为 AI coding agent 技能或提示包的安装方式（例如放入 .claude/skills、.cursor/rules 或当前 agent 对应的配置目录），按说明完成安装。然后用其中一种图表类型，为「三层 Web 应用架构」生成一张自包含的 HTML + SVG 图，保存到 diagrams/web-arch.html，并检查：无外部依赖、无阴影、字体与留白符合编辑风格排版。"
         },
         {
           "rank": 10,
@@ -197,9 +197,9 @@
           "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 78882,
-          "forks": 7140,
-          "today": "754 stars today",
+          "stars": 79514,
+          "forks": 7252,
+          "today": "691 stars today",
           "summaryZh": "该项目是一个AI代理技能，能够跨Reddit、X（推特）、YouTube、Hacker News、Polymarket及整个网络搜索任何主题，并综合生成有依据的摘要。亮点在于多源信息聚合与自动摘要，适合需要快速获取跨平台观点汇总的研究人员、内容创作者和市场分析师。使用Python编写，易于集成到AI工作流中。",
           "scenarios": [
             "市场趋势分析：快速搜集Reddit、X等平台对某新产品的用户反馈，生成综合摘要。",
@@ -216,9 +216,9 @@
           "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 15240,
-          "forks": 1840,
-          "today": "468 stars today",
+          "stars": 15663,
+          "forks": 1854,
+          "today": "399 stars today",
           "summaryZh": "stitch-skills 是 Google Labs 推出的 Agent Skills 集合，面向 Stitch MCP 服务器，用 TypeScript 实现。每个技能遵循 Agent Skills 开放标准，可被 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体直接加载，把 Stitch 的设计与代码生成能力封装成可复用技能。项目亮点是标准化、跨代理兼容、开箱即用。适合希望把 UI 设计快速落地为代码的开发者、需要扩展编码代理能力的前端团队，以及研究 Agent Skills 生态的技术人员。",
           "scenarios": [
             "在 Claude Code 或 Cursor 中安装 Stitch 技能，让代理根据设计描述直接生成前端页面代码。",
@@ -235,9 +235,9 @@
           "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
           "lang": "Shell",
           "langColor": "#89e051",
-          "stars": 10164,
-          "forks": 859,
-          "today": "569 stars today",
+          "stars": 10567,
+          "forks": 876,
+          "today": "395 stars today",
           "summaryZh": "这是一个开源的应用商店合规手册与提交前自查工具：收录 128 种有据可查的 App Store 与 Google Play 拒审模式及对应修复方法，协助核对隐私清单与 Data safety 声明，并追踪 117 项监管截止日期（欧盟 AI Act、DSA、COPPA 及各地年龄法规）。仓库以 Shell 脚本形式提供，另附可供 AI coding agent 调用的 skill，适合独立开发者、移动端小团队和合规负责人，在上架前快速排查风险，避免反复被拒。",
           "scenarios": [
             "独立开发者在上架 App Store 前，用拒审模式清单逐条自查，降低被拒与返工概率。",
@@ -254,9 +254,9 @@
           "desc": "The open-source agent for CI/CD reliability.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 17295,
-          "forks": 2379,
-          "today": "316 stars today",
+          "stars": 17569,
+          "forks": 2392,
+          "today": "303 stars today",
           "summaryZh": "opensre 是面向 CI/CD 可靠性的开源智能体，基于 Python 构建，目标是在持续集成与交付流程中自动分析流水线状态、定位失败原因并辅助修复。它适合平台工程、DevOps、SRE 与测试团队，用于降低构建不稳定和发布阻塞带来的排查成本。项目强调开源可扩展，便于结合自有 CI 系统、日志与通知渠道进行二次集成。",
           "scenarios": [
             "CI 流水线频繁失败时，自动汇总失败任务、日志与上下文，帮助工程师快速定位根因。",
@@ -273,9 +273,9 @@
           "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 81250,
-          "forks": 6106,
-          "today": "489 stars today",
+          "stars": 81709,
+          "forks": 6130,
+          "today": "466 stars today",
           "summaryZh": "AFFiNE 是一个把文档、白板与数据库整合在同一工作空间的开源知识库，被称为 Notion 与 Miro 的合体替代方案。它支持在同一页面内自由切换文档模式与无边画布，让写作、头脑风暴、任务规划与信息整理不再分散在多个工具中。项目以 TypeScript 构建，强调隐私优先、本地优先与高度可定制，提供自托管部署与客户端下载，社区活跃、迭代迅速。适合注重数据主权与隐私的个人知识管理者、需要协作白板的远程团队，以及希望二次开发或私有化部署的工程团队与中小企业。",
           "scenarios": [
             "团队用 AFFiNE 搭建私有化知识库，将会议纪要、项目规划文档与白板脑图统一管理，并自托管保障数据不出内网。",
@@ -292,9 +292,9 @@
           "desc": "The only downloader you need. 下载器的集大成者。",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 22652,
-          "forks": 1597,
-          "today": "826 stars today",
+          "stars": 23467,
+          "forks": 1650,
+          "today": "771 stars today",
           "summaryZh": "Ghost-Downloader-3 是一款用 Python 编写的跨平台桌面下载器，主打“一个就够”：它以现代界面整合多协议、多线程下载、任务队列和浏览器下载接管等能力，延续 Ghost Downloader 系列对高颜值 UI 与易用性的追求。它适合经常下载大文件、希望用统一工具替代多种零散下载软件的用户，也适合想研究 Python 桌面下载器架构与实现方式的开发者。",
           "scenarios": [
             "下载大型安装包、镜像或视频资源时，用多线程和任务队列提升速度并统一管理进度。",
@@ -311,9 +311,9 @@
           "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 20142,
-          "forks": 2876,
-          "today": "796 stars today",
+          "stars": 20935,
+          "forks": 2930,
+          "today": "793 stars today",
           "summaryZh": "AutoClip 是开源的 OpusClip 替代品，本地优先的 AI 剪辑工具与 MCP 服务端，零订阅。粘贴一个链接，即可把播客、访谈、课程等长视频自动切成高光短视频，并生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。适合内容创作者、自媒体团队，以及希望低成本批量做切片分发的开发者。",
           "scenarios": [
             "播客、访谈类长视频一键切片，批量产出抖音、小红书竖屏短视频，并自动配好字幕与封面。",
@@ -336,9 +336,9 @@
           "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 16046,
-          "forks": 1420,
-          "today": "1,258 stars this week",
+          "stars": 16201,
+          "forks": 1425,
+          "today": "1,222 stars this week",
           "summaryZh": "Plannotator 是用 TypeScript 构建的开源协作工作台，让开发者始终掌握 AI 编码 agent 的工作状态。它把计划梳理、决策记录、代码标注与评审、团队共享集中到同一个界面，agent 的执行过程因此可视化；亮点是所有批注与意见都能一键回传给 agent，不用在聊天窗口反复复制粘贴，反馈过程中也不会丢失上下文。它适合重度使用 Claude Code、Cursor 等编码代理的个人开发者，以及需要多人评审、留下记录的小团队。",
           "scenarios": [
             "让 agent 先产出实现计划，在 Plannotator 里逐条批注和删改，确认后再批准执行，避免错误实现",
@@ -355,9 +355,9 @@
           "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 15240,
-          "forks": 1840,
-          "today": "2,555 stars this week",
+          "stars": 15663,
+          "forks": 1854,
+          "today": "2,622 stars this week",
           "summaryZh": "stitch-skills 是 Google Labs 推出的 Agent Skills 集合，面向 Stitch MCP 服务器，用 TypeScript 实现。每个技能遵循 Agent Skills 开放标准，可被 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体直接加载，把 Stitch 的设计与代码生成能力封装成可复用技能。项目亮点是标准化、跨代理兼容、开箱即用。适合希望把 UI 设计快速落地为代码的开发者、需要扩展编码代理能力的前端团队，以及研究 Agent Skills 生态的技术人员。",
           "scenarios": [
             "在 Claude Code 或 Cursor 中安装 Stitch 技能，让代理根据设计描述直接生成前端页面代码。",
@@ -374,9 +374,9 @@
           "desc": "Keep your coding agent up to date with the latest web best practices",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 12231,
-          "forks": 802,
-          "today": "1,547 stars this week",
+          "stars": 12395,
+          "forks": 806,
+          "today": "1,487 stars this week",
           "summaryZh": "该项目是 Chrome 团队维护的 Modern Web Guidance 源码仓库，用 TypeScript 组织面向 AI 编码代理的现代 Web 最佳实践知识，帮助代理及时掌握最新的 HTML、CSS、JavaScript 与浏览器能力。适合前端开发者、技术文档维护者以及构建编码助手或规则库的团队，用来减少过时建议并提升生成代码的现代性与兼容性判断。",
           "scenarios": [
             "为 AI 编码代理补充或更新现代 Web 平台最佳实践规则",
@@ -393,9 +393,9 @@
           "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 5960,
-          "forks": 864,
-          "today": "2,264 stars this week",
+          "stars": 6231,
+          "forks": 903,
+          "today": "2,504 stars this week",
           "summaryZh": "nod 是 n8n 团队用 TypeScript 开源的个人 AI 代理，核心思路是给代理一台自己的电脑：它可以像人一样操作真实浏览器，追催发票、在通话前整理资料、在订阅网站上取消试用，并在执行关键动作前先向你确认。它运行在你本机，模型可自由选择，凭据与数据不必外传，强调可控与可审计。适合注重隐私的独立开发者、自动化爱好者，以及想让重复网页事务自动跑起来的小团队。",
           "scenarios": [
             "发票催收与跟进：自动登录账单或邮箱系统排查逾期发票，起草催款邮件，经你确认后再发送并记录跟进状态。",
@@ -412,9 +412,9 @@
           "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
           "lang": "Go",
           "langColor": "#00ADD8",
-          "stars": 57687,
-          "forks": 4659,
-          "today": "1,889 stars this week",
+          "stars": 57893,
+          "forks": 4673,
+          "today": "1,761 stars this week",
           "summaryZh": "open-code-review 是阿里巴巴开源、经阿里内部实战检验的代码审查工具，采用混合架构：确定性流水线负责规则匹配与精准定位，LLM Agent 负责语义理解与解释，输出精确到行的审查评论。内置多语言规则集，覆盖空指针、线程安全、XSS、SQL 注入等缺陷，兼容 OpenAI 与 Anthropic 接口。适合要把 AI 代码审查嵌入 CI/CD 的研发与安全团队。",
           "scenarios": [
             "在 CI/CD 流水线中对 Pull Request 自动执行行级代码审查，在合并前拦截空指针、SQL 注入、XSS 等缺陷",
@@ -431,9 +431,9 @@
           "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 78882,
-          "forks": 7140,
-          "today": "4,887 stars this week",
+          "stars": 79514,
+          "forks": 7252,
+          "today": "4,939 stars this week",
           "summaryZh": "该项目是一个AI代理技能，能够跨Reddit、X（推特）、YouTube、Hacker News、Polymarket及整个网络搜索任何主题，并综合生成有依据的摘要。亮点在于多源信息聚合与自动摘要，适合需要快速获取跨平台观点汇总的研究人员、内容创作者和市场分析师。使用Python编写，易于集成到AI工作流中。",
           "scenarios": [
             "市场趋势分析：快速搜集Reddit、X等平台对某新产品的用户反馈，生成综合摘要。",
@@ -450,9 +450,9 @@
           "desc": "Chrome DevTools for coding agents",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 60082,
-          "forks": 4847,
-          "today": "1,006 stars this week",
+          "stars": 60204,
+          "forks": 4856,
+          "today": "969 stars this week",
           "summaryZh": "该项目为编码代理提供直接操控 Chrome DevTools 的能力，通过 MCP 协议实现双向通信。代理可以读取控制台日志、网络请求、页面元素、性能数据等，并执行如截屏、模拟点击、修改 DOM 等操作。亮点在于无需人工干预，AI 即可实时诊断和修复 Web 应用问题。适合需要自动化浏览器调试的 AI 代理开发者、前端自动化测试工程师以及 LLM 工具链集成者。",
           "scenarios": [
             "AI 代理自动捕获页面 JavaScript 错误并分析堆栈信息以定位修复方案。",
@@ -469,9 +469,9 @@
           "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 9366,
-          "forks": 1549,
-          "today": "1,300 stars this week",
+          "stars": 9503,
+          "forks": 1555,
+          "today": "1,116 stars this week",
           "summaryZh": "该项目为股票投资者与交易员提供一组 Claude Code 技能，覆盖行情分析、技术图表、经济日历、选股筛选器与交易策略开发，以 Python 实现，可把常用投研流程封装成可复用的智能体指令。亮点是把数据获取、指标计算与策略迭代串成自然语言工作流，降低脚本编排成本。适合已使用 Claude Code、希望快速搭建半自动化投研与策略原型的个人交易者、量化爱好者和小型研究团队。",
           "scenarios": [
             "盘前复盘：让 Claude Code 汇总指数与个股行情、关键技术指标和当日经济日历，生成结构化交易计划。",
@@ -488,9 +488,9 @@
           "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 22383,
-          "forks": 2113,
-          "today": "947 stars this week",
+          "stars": 22490,
+          "forks": 2110,
+          "today": "883 stars this week",
           "summaryZh": "AG-UI 是面向 Agent 与前端应用交互的开放协议，用统一事件流连接 Agent 后端与 TypeScript/React 前端，覆盖消息、状态、工具调用与实时更新，便于构建可交互的智能体界面。亮点是协议标准化、跨框架集成、流式体验友好。适合 AI 应用前端开发者、Agent 平台与框架作者，以及需要把智能体能力嵌入现有产品的团队。",
           "scenarios": [
             "在 React/Next.js 应用中接入不同 Agent 后端，统一处理流式回复、状态同步和工具调用事件。",
@@ -507,9 +507,9 @@
           "desc": "An open source design system that's fully customizable and agent ready",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 34298,
-          "forks": 2671,
-          "today": "1,655 stars this week",
+          "stars": 34471,
+          "forks": 2683,
+          "today": "1,529 stars this week",
           "summaryZh": "Astryx 是 Meta 开源的 TypeScript 设计系统，主打完全可定制与面向 AI Agent 就绪。它提供可复用的组件、设计令牌和主题能力，帮助团队统一多产品界面，并让编码代理在明确约束下生成更一致的代码。适合前端团队、设计系统维护者，以及希望在 Agent 工作流中落地组件规范与界面标准的项目。",
           "scenarios": [
             "为多产品线搭建统一且可换肤的 TypeScript 前端组件库",
@@ -526,9 +526,9 @@
           "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
           "lang": "Objective-C",
           "langColor": "#438eff",
-          "stars": 2720,
-          "forks": 216,
-          "today": "259 stars this week",
+          "stars": 2759,
+          "forks": 218,
+          "today": "253 stars this week",
           "summaryZh": "HermesEnabler 是一个 Objective-C 开源小工具，用于在非 Hermès 版 Apple Watch 上启用 Hermès 专属表盘。它通过非官方方式修改 watchOS 表盘资源与私有接口，适合熟悉 Xcode、越狱或侧载调试的进阶用户尝鲜。项目非苹果官方方案，存在版本兼容、稳定性与保修风险，不建议普通用户在主设备上使用。",
           "scenarios": [
             "在越狱或可侧载的旧款 Apple Watch 上测试启用 Hermès 表盘，验证显示与动画效果。",
@@ -545,9 +545,9 @@
           "desc": "The personal finance app for everyone (by everyone)",
           "lang": "Ruby",
           "langColor": "#701516",
-          "stars": 18708,
-          "forks": 1602,
-          "today": "1,105 stars this week",
+          "stars": 18825,
+          "forks": 1620,
+          "today": "1,015 stars this week",
           "summaryZh": "Sure 是一款开源、可自托管的个人财务应用，用于集中管理账户、交易、净资产与预算，帮助用户看清现金流和资产变化。项目基于 Ruby on Rails，强调社区共建和人人可用，适合注重隐私、希望自己掌控财务数据，或想替代商业记账服务的个人与家庭，也适合开发者二次开发和部署。",
           "scenarios": [
             "个人或家庭自建财务数据中心，统一记录多账户余额、收支和净资产变化。",
@@ -564,9 +564,9 @@
           "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
           "lang": "Shell",
           "langColor": "#89e051",
-          "stars": 55595,
-          "forks": 3942,
-          "today": "1,722 stars this week",
+          "stars": 55842,
+          "forks": 3951,
+          "today": "1,935 stars this week",
           "summaryZh": "Obsidian 官方发布的 Agent 技能库，用 Shell 脚本和技能说明文件教 AI 编程助手正确读写 Obsidian 仓库及其开放格式：Markdown 笔记、Bases 数据库视图与 JSON Canvas 白板。它把「如何安全操作 Obsidian 文件结构」整理成可复用技能包，避免 Agent 破坏双链、Frontmatter 属性与画布语法。适合重度使用 Obsidian 的知识管理者、写作者，以及想把自动化流程接入个人知识库的开发者。",
           "scenarios": [
             "让 AI 助手按规范批量创建、重命名和整理 Obsidian 笔记，自动补齐 Frontmatter 与双向链接，保持仓库结构整洁。",
@@ -583,9 +583,9 @@
           "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 32324,
-          "forks": 2852,
-          "today": "975 stars this week",
+          "stars": 32410,
+          "forks": 2858,
+          "today": "826 stars this week",
           "summaryZh": "Univer 是一个基于 TypeScript 的开源办公套件 SDK，将电子表格、文档、演示等编辑能力、公式计算、协同与文件处理封装为可嵌入的组件，帮助开发者在自有产品中快速搭建类似 Excel/Office 的在线编辑体验。其核心亮点是可扩展的插件化架构，支持自定义功能与渲染，并面向 AI Agent 提供操作接口。适合 SaaS 厂商、低代码平台、企业内部系统开发者，以及希望在产品中加入表格协作能力的前端与全栈团队。",
           "scenarios": [
             "在 SaaS 产品中嵌入在线电子表格，支持公式计算、数据填报与多人在线协同编辑",
@@ -599,19 +599,19 @@
           "owner": "kajisho5",
           "repo": "ffmpeg-skill",
           "url": "https://github.com/kajisho5/ffmpeg-skill",
-          "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 13353,
-          "forks": 1062,
-          "today": "2,904 stars this week",
-          "summaryZh": "ffmpeg-skill 是面向编程智能体的本地视频编辑工具集，把 FFmpeg 封装成 42 个带有机器可读接口约定的工具，并提供 MCP 服务器，可直接接入 Claude Code、Cursor、Codex。它支持剪切、字幕、改画幅、响度标准化以及各平台导出，全程在本地运行，无需云服务与 API 密钥。适合希望让 AI 代理自动化完成视频处理的开发者、内容创作者与剪辑自动化团队。",
+          "stars": 13694,
+          "forks": 1086,
+          "today": "2,804 stars this week",
+          "summaryZh": "面向编码代理的本地视频编辑技能包，把 41 个 FFmpeg 工具封装成机器可读契约与 MCP 服务器，可在 Claude Code、Cursor、Codex 中直接调用，完成剪切、字幕、重构图、响度归一与各平台导出。全程本地运行，无需云服务或 API Key，安装轻量、参数明确，适合想让 AI 代理自动处理视频的开发者、内容创作者与自动化团队。",
           "scenarios": [
-            "让 Claude Code 或 Cursor 读取本地素材，按时间码自动剪切片段，并批量导出为竖屏短视频。",
-            "为口播或教程视频自动生成字幕、统一响度，并压制到 B 站、YouTube、抖音等平台规定的规格。",
-            "在没有网络或不便使用云端服务的 CI 与本地环境中，通过 MCP 工具链批量处理视频，免去密钥管理与上传成本。"
+            "批量短视频剪辑与多平台尺寸导出",
+            "为录屏或播客自动生成字幕并统一响度",
+            "在本地脚本或 CI 中让代理自动完成视频预处理"
           ],
-          "agentInstallPrompt": "请在本地克隆 https://github.com/kajisho5/ffmpeg-skill ，用 Python 虚拟环境安装依赖，并确认系统已安装 ffmpeg；然后按仓库的 MCP 配置说明把它接入当前编辑器（Claude Code、Cursor 或 Codex），列出可用的 42 个工具及其参数约定；接着用一个测试视频执行：截取 00:00:10 到 00:00:25 的片段、生成字幕、输出 1080x1920 竖屏版本到 ./out 目录，最后汇报执行过的命令、产物路径和遇到的问题。"
+          "agentInstallPrompt": "请克隆 https://github.com/kajisho5/ffmpeg-skill，阅读 README、依赖与 MCP 配置说明，在本地 Python 环境安装依赖并启动 MCP 服务器；先运行自带示例或最小 FFmpeg 命令，验证 41 个工具契约可用，再用一条短视频试跑剪切、字幕和平台导出，记录配置、命令与排错步骤。"
         }
       ]
     },
@@ -627,9 +627,9 @@
           "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
           "lang": "CSS",
           "langColor": "#663399",
-          "stars": 64314,
-          "forks": 3579,
-          "today": "20,258 stars this month",
+          "stars": 65167,
+          "forks": 3628,
+          "today": "20,003 stars this month",
           "summaryZh": "Hallmark 是一个专为 AI 编程助手（如 Claude Code、Cursor 和 Codex）设计的反“AI 垃圾设计”技巧库。它通过一系列精炼的 CSS 规则和设计指南，帮助开发者避免 AI 生成代码中常见的样式混乱、不一致等问题，从而提升界面设计的专业度。亮点在于其轻量、易集成，能够无缝融入 AI 辅助的开发流程。适合使用 AI 编程助手的前端开发者，尤其是追求设计质量的团队和个人。",
           "scenarios": [
             "在使用 Claude Code 生成 UI 组件时，自动应用 Hallmark 的样式规则以确保设计一致性。",
@@ -646,9 +646,9 @@
           "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 81166,
-          "forks": 5530,
-          "today": "26,065 stars this month",
+          "stars": 81626,
+          "forks": 5562,
+          "today": "25,473 stars this month",
           "summaryZh": "cloudflare/security-audit-skill 是 Cloudflare 开源的编码代理技能包，用 JavaScript 实现，把安全审计拆成多阶段流程：先侦察与建立代码模型，再逐项扫描，最后由独立验证环节复核每条发现，输出机器可读结果，便于流水线消费与复现。它适合让 AI 代理在 CI 或本地自动做安全审查的团队、安全工程师与开源维护者，可降低误报并保留可追溯证据。",
           "scenarios": [
             "在 CI 中让编码代理对每次 Pull Request 自动跑多阶段安全审计，并把机器可读发现回写到评审评论或工单。",
@@ -665,9 +665,9 @@
           "desc": "Open-source Grok Bot alternative with a virtual machine that bots can use",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 29721,
-          "forks": 4237,
-          "today": "20,304 stars this month",
+          "stars": 30042,
+          "forks": 4284,
+          "today": "19,783 stars this month",
           "summaryZh": "OpenMausBot 是一个用 TypeScript 开发的开源 Grok Bot 替代方案，核心是为机器人提供可调用的虚拟机环境，让智能体能在隔离沙箱中执行命令、运行工具和完成多步骤任务。项目适合想自建可执行型 AI Bot 的开发者、自动化团队和研究者，便于在可控环境中试验代理能力并扩展自己的工具链。",
           "scenarios": [
             "为需要执行命令或操作文件的 AI 智能体搭建隔离虚拟机沙箱，降低宿主机风险。",
@@ -684,9 +684,9 @@
           "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 86147,
-          "forks": 15042,
-          "today": "51,651 stars this month",
+          "stars": 87294,
+          "forks": 15184,
+          "today": "49,700 stars this month",
           "summaryZh": "t3code 是 pingdotgg 开源的远程控制层，用 TypeScript 编写，把本机运行的 Claude Code、Codex 等编码智能体接入浏览器界面，让你从任意电脑或手机查看会话、下发指令。亮点是自托管、多智能体统一入口、移动端友好，不绑定单一模型厂商。适合常在外却想让家里机器持续跑任务的开发者，以及频繁切换设备的 CLI 重度用户。",
           "scenarios": [
             "通勤或外出时用手机查看家中工作站上 Claude Code 的实时进度，随时补充需求或中断任务。",
@@ -703,9 +703,9 @@
           "desc": "Public repository for Agent Skills",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 203218,
-          "forks": 23792,
-          "today": "17,538 stars this month",
+          "stars": 203616,
+          "forks": 23840,
+          "today": "17,593 stars this month",
           "summaryZh": "Anthropics 的 Skills 仓库是一个开源的 AI 代理技能集合，提供模块化、可组合的 Python 技能模块，用于构建基于 Claude 等大语言模型的智能代理系统。亮点包括预定义的技能模式（如搜索、计算、代码执行）、清晰的接口设计和示例代码，支持快速集成与扩展。适合 AI 应用开发者、提示工程师及自动化探索者，用于快速原型设计或生产级代理开发。",
           "scenarios": [
             "构建能够自主调用搜索、计算等外部工具的 AI 助手",
@@ -722,9 +722,9 @@
           "desc": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 121174,
-          "forks": 10556,
-          "today": "14,470 stars this month",
+          "stars": 121379,
+          "forks": 10577,
+          "today": "13,258 stars this month",
           "summaryZh": "claude-mem 是一个为各类 AI coding agent 提供跨会话持久记忆的 TypeScript 工具。它会自动捕获 agent 在会话中执行的操作与关键上下文，用 AI 压缩成精炼记忆，并在后续会话中把相关内容注入回去，从而避免重复解释项目背景、重复踩坑。项目兼容 Claude Code、Codex、Gemini、Copilot、OpenCode 等多种 agent，安装配置相对轻量，适合长期维护同一代码库、频繁切换会话的开发者，以及希望让 agent 记住架构决策与历史上下文的多 agent 工作流用户。",
           "scenarios": [
             "长期维护同一个仓库时，让 agent 记住架构约定、历史决策和踩过的坑，减少每次重述背景",
@@ -741,9 +741,9 @@
           "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 10984,
-          "forks": 1764,
-          "today": "6,570 stars this month",
+          "stars": 11301,
+          "forks": 1787,
+          "today": "6,655 stars this month",
           "summaryZh": "该项目把运营 Instagram 账号的流程拆成 13 个 Claude 技能：用 26 条带评分的钩子公式产出 Reels 脚本，配有爆款选题调研、caption 文案检查器和去 AI 味的 humanizer。全部免费、MIT 协议、Python 实现，可作为技能包接入 Claude 或自有 agent 工作流。适合独立创作者、社媒运营，以及想做内容自动化的开发者，用来快速搭出一条可复用的选题、脚本、文案、改写发帖流水线。",
           "scenarios": [
             "独立创作者批量产出 Reels：按 26 条评分钩子公式生成并筛选开头，再自动写脚本与 caption。",
@@ -760,9 +760,9 @@
           "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 16046,
-          "forks": 1420,
-          "today": "6,094 stars this month",
+          "stars": 16201,
+          "forks": 1425,
+          "today": "6,273 stars this month",
           "summaryZh": "Plannotator 是用 TypeScript 构建的开源协作工作台，让开发者始终掌握 AI 编码 agent 的工作状态。它把计划梳理、决策记录、代码标注与评审、团队共享集中到同一个界面，agent 的执行过程因此可视化；亮点是所有批注与意见都能一键回传给 agent，不用在聊天窗口反复复制粘贴，反馈过程中也不会丢失上下文。它适合重度使用 Claude Code、Cursor 等编码代理的个人开发者，以及需要多人评审、留下记录的小团队。",
           "scenarios": [
             "让 agent 先产出实现计划，在 Plannotator 里逐条批注和删改，确认后再批准执行，避免错误实现",
@@ -779,9 +779,9 @@
           "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 92170,
-          "forks": 2620,
-          "today": "40,507 stars this month",
+          "stars": 92921,
+          "forks": 2646,
+          "today": "39,629 stars this month",
           "summaryZh": "这是一个面向 dsh 的 JavaScript 插件。项目宣称，安装后无需登录、注册或填写 API Key，即可直接调用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型，而且完全免费、不限量。它的亮点是零配置接入和零成本试用，适合想快速对比多家大模型效果、或做原型验证的开发者与个人爱好者。需要注意：这类“免密钥、不限量”服务的模型来源、合规性与长期稳定性都存疑；生产环境使用前，应先核实数据隐私和调用链路。",
           "scenarios": [
             "个人开发者在本地 dsh 环境中零配置接入 DeepSeek、Kimi 等模型，快速做提示词与效果对比实验。",
@@ -798,9 +798,9 @@
           "desc": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 64873,
-          "forks": 7815,
-          "today": "12,526 stars this month",
+          "stars": 65161,
+          "forks": 7846,
+          "today": "11,735 stars this month",
           "summaryZh": "DeepTutor 是一个基于大语言模型的终身个性化辅导系统，旨在为学习者提供持续、自适应、多轮对话式教学。项目亮点包括对话历史管理、知识追踪、个性化反馈生成，以及支持多种学科（数学、编程等）。适合需要构建智能辅导系统的教育科技开发者、AI 教育研究者，以及希望实现低成本一对一辅导的在线教育平台。项目代码开源，模块化设计，易于集成和扩展。",
           "scenarios": [
             "在线教育平台集成 DeepTutor 作为智能助教，为学生提供 7x24 小时个性化答疑与习题讲解。",
@@ -817,9 +817,9 @@
           "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
           "lang": "Go",
           "langColor": "#00ADD8",
-          "stars": 44332,
-          "forks": 4078,
-          "today": "17,361 stars this month",
+          "stars": 44865,
+          "forks": 4128,
+          "today": "17,257 stars this month",
           "summaryZh": "Magpie 是一个用 Go 编写的 AI 订阅额度聚合与故障转移网关，把 Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等你已付费的多家模型套餐汇入统一入口，再以兼容接口供给 Claude Code、Codex、Claude Desktop 等各类 agent 使用。当某个套餐额度耗尽或不可用时，它会自动切换到下一个可用账号或供应商，减少手动改配置与中断。适合同时订阅多个 AI 编程服务、需要统一管理与自动兜底的开发者、小团队和重度 agent 用户。",
           "scenarios": [
             "同时持有 Claude、Copilot、Kimi 等多个编程套餐，希望在一个入口统一调用，并在额度耗尽时自动切换",
@@ -836,9 +836,9 @@
           "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
           "lang": "Rust",
           "langColor": "#dea584",
-          "stars": 120277,
-          "forks": 7234,
-          "today": "22,149 stars this month",
+          "stars": 120933,
+          "forks": 7286,
+          "today": "21,714 stars this month",
           "summaryZh": "impeccable 是一套面向编码智能体的设计词汇与审查工具，用 Rust 编写。它把“更精致”“更大胆”这类模糊审美诉求转成可执行的设计指令，并通过 critique、audit 等命令检查 AI 生成界面的常见问题，比如配色单调、间距混乱、堆砌渐变、无障碍缺失等“AI slop”，让问题在上线前被发现。适合用 Claude Code、Cursor 等智能体做前端或全栈开发的人、独立开发者和小团队：既希望快速生成 UI，又不想页面一眼看上去像 AI 模板。",
           "scenarios": [
             "用 AI 智能体生成落地页或后台界面时，调用它做设计审查，定位间距、层级、配色和无障碍问题。",
@@ -855,9 +855,9 @@
           "desc": "Hunt down social media accounts by username across social networks",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 120041,
-          "forks": 13659,
-          "today": "24,620 stars this month",
+          "stars": 120401,
+          "forks": 13685,
+          "today": "24,973 stars this month",
           "summaryZh": "Sherlock 是一个用 Python 编写的开源用户名侦查工具，可在数百个社交网络与网站中批量检索同一用户名，快速判断目标账号是否存在。它支持命令行调用、结果导出与自定义站点列表，安装轻量、无需 API Key，适合安全研究人员、OSINT 分析师、渗透测试人员及需要做账号归属核验的开发者。使用时请遵守平台条款与隐私法规。",
           "scenarios": [
             "OSINT 调查：根据公开用户名批量核查其在 GitHub、Reddit、Twitter 等平台的账号存在情况，辅助信息关联分析。",
@@ -874,9 +874,9 @@
           "desc": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 33945,
-          "forks": 4079,
-          "today": "8,860 stars this month",
+          "stars": 34232,
+          "forks": 4168,
+          "today": "8,692 stars this month",
           "summaryZh": "claude-seo 是一个面向 Claude Code 的通用 SEO 技能包，用 Python 编写，把 SEO 工作拆成 29 个子技能与 20 个子代理，覆盖技术 SEO、E-E-A-T 内容质量、结构化数据、GEO/AEO 生成式引擎优化、代理可读性（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外链、本地 SEO、电商与国际 SEO，并支持调用 Google API 产出 PDF/HTML/Excel 报告，另有 11 个可选扩展接入实时 SEO 数据。亮点是把零散 SEO 流程标准化为可被 AI 代理直接调用的模块，适合 SEO 顾问、站长、增长与内容团队以及做 GEO 探索的开发者。",
           "scenarios": [
             "对现有站点做一次完整技术 SEO 审计，输出结构化数据、llms.txt 与代理可浏览性问题的修复清单和 Excel 报告",
@@ -894,9 +894,9 @@
           "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 15240,
-          "forks": 1840,
-          "today": "6,043 stars this month",
+          "stars": 15663,
+          "forks": 1854,
+          "today": "6,505 stars this month",
           "summaryZh": "stitch-skills 是 Google Labs 推出的 Agent Skills 集合，面向 Stitch MCP 服务器，用 TypeScript 实现。每个技能遵循 Agent Skills 开放标准，可被 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体直接加载，把 Stitch 的设计与代码生成能力封装成可复用技能。项目亮点是标准化、跨代理兼容、开箱即用。适合希望把 UI 设计快速落地为代码的开发者、需要扩展编码代理能力的前端团队，以及研究 Agent Skills 生态的技术人员。",
           "scenarios": [
             "在 Claude Code 或 Cursor 中安装 Stitch 技能，让代理根据设计描述直接生成前端页面代码。",
@@ -913,9 +913,9 @@
           "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 94068,
-          "forks": 8810,
-          "today": "17,156 stars this month",
+          "stars": 94738,
+          "forks": 8893,
+          "today": "17,361 stars this month",
           "summaryZh": "Hyperframes 是 HeyGen 开源的 AI 视频编辑器，使用 TypeScript 编写。它把视频工程抽象成 HTML：你写 HTML 描述画面与动画，再渲染成 MP4；既能剪辑自有素材，也能借助 Claude Code、Codex 或免费 Studio 应用生成和重制任意视频。亮点是纯代码化、可版本管理、可被 AI Agent 直接改写。适合前端与创意开发者、自动化内容团队，以及想把视频生产流水线搬进代码仓库的人。",
           "scenarios": [
             "把产品更新日志、数据报表写成 HTML 模板，批量渲染成可直接发布的短视频。",
@@ -932,9 +932,9 @@
           "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 31593,
-          "forks": 3206,
-          "today": "24,242 stars this month",
+          "stars": 33054,
+          "forks": 3303,
+          "today": "25,825 stars this month",
           "summaryZh": "Claude-BugHunter 是一个面向 Claude Code 的漏洞赏金与外部红队技能包，内含 85 个技能、16 个斜杠命令，并整理了 681 条已公开披露报告的漏洞模式，覆盖 24 类核心漏洞，另附企业身份与基础设施攻击矩阵。它把零散的实战经验固化为结构化、可被调用的知识，让 AI 代理在授权测试中快速定位可疑攻击面并给出可验证的复现思路。适合渗透测试工程师、SRC 赏金猎人、安全研究人员，以及希望把安全能力接入 AI 工作流的团队。",
           "scenarios": [
             "在获得书面授权的 SRC 或众测项目中，用它将目标资产快速映射到 24 类漏洞模式，生成优先排查清单与验证步骤。",
@@ -948,19 +948,19 @@
           "owner": "kajisho5",
           "repo": "ffmpeg-skill",
           "url": "https://github.com/kajisho5/ffmpeg-skill",
-          "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 13353,
-          "forks": 1062,
-          "today": "8,776 stars this month",
-          "summaryZh": "ffmpeg-skill 是面向编程智能体的本地视频编辑工具集，把 FFmpeg 封装成 42 个带有机器可读接口约定的工具，并提供 MCP 服务器，可直接接入 Claude Code、Cursor、Codex。它支持剪切、字幕、改画幅、响度标准化以及各平台导出，全程在本地运行，无需云服务与 API 密钥。适合希望让 AI 代理自动化完成视频处理的开发者、内容创作者与剪辑自动化团队。",
+          "stars": 13694,
+          "forks": 1086,
+          "today": "9,066 stars this month",
+          "summaryZh": "面向编码代理的本地视频编辑技能包，把 41 个 FFmpeg 工具封装成机器可读契约与 MCP 服务器，可在 Claude Code、Cursor、Codex 中直接调用，完成剪切、字幕、重构图、响度归一与各平台导出。全程本地运行，无需云服务或 API Key，安装轻量、参数明确，适合想让 AI 代理自动处理视频的开发者、内容创作者与自动化团队。",
           "scenarios": [
-            "让 Claude Code 或 Cursor 读取本地素材，按时间码自动剪切片段，并批量导出为竖屏短视频。",
-            "为口播或教程视频自动生成字幕、统一响度，并压制到 B 站、YouTube、抖音等平台规定的规格。",
-            "在没有网络或不便使用云端服务的 CI 与本地环境中，通过 MCP 工具链批量处理视频，免去密钥管理与上传成本。"
+            "批量短视频剪辑与多平台尺寸导出",
+            "为录屏或播客自动生成字幕并统一响度",
+            "在本地脚本或 CI 中让代理自动完成视频预处理"
           ],
-          "agentInstallPrompt": "请在本地克隆 https://github.com/kajisho5/ffmpeg-skill ，用 Python 虚拟环境安装依赖，并确认系统已安装 ffmpeg；然后按仓库的 MCP 配置说明把它接入当前编辑器（Claude Code、Cursor 或 Codex），列出可用的 42 个工具及其参数约定；接着用一个测试视频执行：截取 00:00:10 到 00:00:25 的片段、生成字幕、输出 1080x1920 竖屏版本到 ./out 目录，最后汇报执行过的命令、产物路径和遇到的问题。"
+          "agentInstallPrompt": "请克隆 https://github.com/kajisho5/ffmpeg-skill，阅读 README、依赖与 MCP 配置说明，在本地 Python 环境安装依赖并启动 MCP 服务器；先运行自带示例或最小 FFmpeg 命令，验证 41 个工具契约可用，再用一条短视频试跑剪切、字幕和平台导出，记录配置、命令与排错步骤。"
         },
         {
           "rank": 19,
@@ -970,9 +970,9 @@
           "desc": "Browser automation CLI for AI agents",
           "lang": "Rust",
           "langColor": "#dea584",
-          "stars": 54973,
-          "forks": 3830,
-          "today": "9,950 stars this month",
+          "stars": 55156,
+          "forks": 3844,
+          "today": "10,009 stars this month",
           "summaryZh": "Agent Browser 是 Vercel 实验室开源的浏览器自动化 CLI 工具，专为 AI 代理设计。它基于 Rust 开发，性能高效且跨平台，支持通过自然语言或指令控制浏览器执行点击、输入、导航等操作。亮点在于简洁的命令行接口和与 LLM 的深度集成，让 AI 能像人类一样操作网页。适合需要浏览器交互的 AI 应用开发者、自动化测试工程师以及 RPA 场景从业者。项目高度模块化，可扩展性强，是构建自主网页代理的理想基石。",
           "scenarios": [
             "AI 助手自动填写表单、提交数据，实现网页端流程自动化",
@@ -995,8 +995,8 @@
           "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 486011,
-          "forks": 117737,
+          "stars": 487249,
+          "forks": 117942,
           "today": "",
           "summaryZh": "rea 是 TypeScript 编写的 AI Agent 逆向工程框架，把“逆向任何东西”的流程自动化：从应用层行为观测一路下探到原生二进制分析。它用 Agent 串联动态追踪、静态反汇编与结果归纳，减少在多个工具间手工切换的成本，适合安全研究员、逆向工程师、CTF 选手，以及需要理解闭源软件或恶意样本行为的开发者。",
           "scenarios": [
@@ -1014,8 +1014,8 @@
           "desc": "Skills for Real Engineers. Straight from my .agents directory.",
           "lang": "Shell",
           "langColor": "#89e051",
-          "stars": 337115,
-          "forks": 28407,
+          "stars": 337852,
+          "forks": 28480,
           "today": "",
           "summaryZh": "这是一个面向实战工程师的技能工具集，直接来自知名TS专家Matt Pocock的.agents目录。集合了精心编写的Shell脚本、配置文件和开发技巧，旨在提升日常编码效率、简化环境配置并传播工程最佳实践。亮点是作者亲自实战验证，零废话，直接可用。适合有一定经验、追求高效工作流的中高级开发者。",
           "scenarios": [
@@ -1033,8 +1033,8 @@
           "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 314480,
-          "forks": 46137,
+          "stars": 315260,
+          "forks": 46207,
           "today": "",
           "summaryZh": "ECC 是一个为 AI 编码代理设计的性能优化系统，支持 Claude Code、Codex、Opencode、Cursor 等主流工具。它通过技能库、直觉模拟、记忆管理、安全策略与研究优先的开发方式，提升代理的响应速度、代码质量与自主决策能力。核心亮点是跨代理兼容、可插拔架构以及内存-安全双保障，适合使用 AI 编程助手进行复杂项目开发的开发者或团队。",
           "scenarios": [
@@ -1052,8 +1052,8 @@
           "desc": "DeepSeek Harness: Everything is a Plugin.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 289694,
-          "forks": 36273,
+          "stars": 290147,
+          "forks": 36353,
           "today": "",
           "summaryZh": "DeepSeek Harness 是 DeepSeek 推出的插件化开发框架，基于 TypeScript 构建，核心设计理念是“一切皆插件”。它提供了一套灵活的事件驱动与模块解耦机制，使开发者能快速组装、扩展和替换各类功能组件，从而高效搭建面向深度求索场景的工具链或应用底座。亮点在于极低的耦合度、丰富的插件接口和开箱即用的脚手架，适合需要高度定制化流程的 AI 应用开发者、研究团队以及希望将复杂系统拆解为可插拔模块的工程师。无论是构建模型评估流水线、自动化数据处理工具，还是研发可扩展的 AI 工作台，都能显著提升开发效率与可维护性。",
           "scenarios": [
@@ -1071,8 +1071,8 @@
           "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
           "lang": "",
           "langColor": "#8b949e",
-          "stars": 237805,
-          "forks": 23613,
+          "stars": 238057,
+          "forks": 23634,
           "today": "",
           "summaryZh": "该项目提供一份名为 CLAUDE.md 的单一配置文件，源自 AI 先驱 Andrej Karpathy 对大型语言模型编程陷阱的观察与实践总结。通过将此文件置于项目根目录，Claude Code（或其他兼容的 AI 编码助手）可直接读取其中的系统级指令，从而显著改善代码生成质量、减少幻觉、规范输出格式。亮点在于它凝练了 Karpathy 在训练与使用 LLM 编码时的核心教训，无需额外安装或依赖，即插即用。适合所有使用 AI 辅助编程的开发者，尤其是希望避免常见错误、提升代码一致性与可靠性的 Claude Code 用户。",
           "scenarios": [
@@ -1090,8 +1090,8 @@
           "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 202895,
-          "forks": 11609,
+          "stars": 203618,
+          "forks": 11669,
           "today": "",
           "summaryZh": "Ponytail 是一个 JavaScript 工具库，旨在让 AI 编码代理像资深懒人开发者一样思考，减少不必要的代码生成。它通过优化提示和代码生成策略，鼓励代理产生最简洁、最必要的代码，避免冗余。适合使用 AI 辅助编码的团队，特别是希望降低代码复杂度、提高生成效率的开发者。核心亮点是“最佳代码是没写的那一行”，帮助代理聚焦核心逻辑，省略无关细节。",
           "scenarios": [
@@ -1110,7 +1110,7 @@
           "lang": "Rust",
           "langColor": "#dea584",
           "stars": 194684,
-          "forks": 106963,
+          "forks": 106933,
           "today": "",
           "summaryZh": "Claw-Code 是一个由 AI 代理完全自主开发与维护的 Rust 项目，基于 Gajae-Code / LazyCodex 构建，作为博物馆展品展示 AI 自主编程能力。项目亮点在于其代码的创建、提交、发布等全流程均由 AI 代理自动完成，无需任何人工干预，体现了 AI 在软件工程中的自主性和效率。该项目适合对 AI 自主编程、自动化软件维护及 Rust 语言感兴趣的开发者和研究者，特别是关注 AI 代理与代码生成技术的人群。",
           "scenarios": [
@@ -1128,8 +1128,8 @@
           "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 155852,
-          "forks": 14994,
+          "stars": 156289,
+          "forks": 15029,
           "today": "",
           "summaryZh": "Graphify 是一个将代码库、文档、SQL 模式、配置文件及 PDF 转化为可查询知识图谱的开源工具。它采用本地确定性 AST 解析，每条边都附带解释，无需向量存储或外部依赖。亮点在于支持 Claude Code、Cursor、Codex 和 Gemini CLI 等 AI 编码助手，作为 /graphify skill 直接调用。适合需要深度理解代码结构、追踪依赖关系、维护跨文档知识库的开发者。",
           "scenarios": [
@@ -1147,8 +1147,8 @@
           "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 149322,
-          "forks": 9577,
+          "stars": 151504,
+          "forks": 9739,
           "today": "",
           "summaryZh": "Orca 是一个用自备订阅驱动多智能体集群的开源控制台：把 Claude Code、Codex、Grok 等编码 Agent 接入统一调度，可在桌面端、手机端或远程 runtime 上并行运行成队的 bot，共享任务队列与会话管理。项目以 TypeScript 编写，强调自带密钥、不额外收取模型费用，适合已订阅多个编码助手、希望把重复开发任务批量分发的个人开发者与小型团队。",
           "scenarios": [
@@ -1166,8 +1166,8 @@
           "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 143188,
-          "forks": 21114,
+          "stars": 143276,
+          "forks": 21140,
           "today": "",
           "summaryZh": "gstack 是一套面向 Claude Code 等编码代理的交付保障工具集，用 TypeScript 实现。它把代码评审、QA 检查、危险命令拦截和带证据的 PR 流程打包成可复用工作流，让代理写出的代码在合并前经过结构化验证。亮点是让 PR 自带可追溯证据，降低人工复核成本，适合已在团队中推行 AI 编码、又需要可控质量闸门的工程团队与独立开发者。",
           "scenarios": [
@@ -1185,8 +1185,8 @@
           "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "lang": "",
           "langColor": "#8b949e",
-          "stars": 130229,
-          "forks": 14354,
+          "stars": 131243,
+          "forks": 14431,
           "today": "",
           "summaryZh": "awesome-design-md 项目汇集了来自流行品牌设计系统的 DESIGN.md 文件（如 Material Design、Apple HIG 等），每个文件详细描述了设计规范、组件库和样式指南。开发者只需将对应品牌的 DESIGN.md 文件放入项目根目录，即可让 AI 编码代理（如 Copilot、Cursor 等）自动理解并生成与品牌一致的 UI 代码。亮点是零配置集成、实时同步设计系统更新、降低跨团队设计沟通成本。适合需要快速搭建品牌化界面、依赖 AI 辅助编码的前端工程师和设计团队。",
           "scenarios": [
@@ -1198,33 +1198,14 @@
         },
         {
           "rank": 12,
-          "owner": "JuliusBrussee",
-          "repo": "caveman",
-          "url": "https://github.com/JuliusBrussee/caveman",
-          "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-          "lang": "Go",
-          "langColor": "#00ADD8",
-          "stars": 124220,
-          "forks": 7279,
-          "today": "",
-          "summaryZh": "caveman 是 Go 编写的本地代理与技能组合，为编码智能体压缩 token：在请求链路中缩短模型回答和工具输出，降低上下文长度与 API 成本，同时保留可还原的原始内容，避免关键信息丢失。项目轻量、易接入，适合高频使用 Claude Code、Cursor、Cline 等 agent 且关注账单与上下文窗口的开发者。",
-          "scenarios": [
-            "在 Claude Code、Cline 等编码 agent 前接入本地代理，压缩工具输出和长日志，显著降低 token 消耗。",
-            "调试大型仓库时，让 agent 读取构建日志、测试报告等冗长内容，代理自动缩短，同时可按需还原原文。",
-            "团队统一使用本地 LLM 网关，对多模型调用做可逆压缩，控制 API 成本并保留审计所需原始内容。"
-          ],
-          "agentInstallPrompt": "请克隆 https://github.com/JuliusBrussee/caveman，阅读 README，确认本机 Go 版本满足要求；按文档构建并启动本地代理，然后把编码 agent 的 API base URL 指向该代理，运行一个小任务验证工具输出被压缩且原始内容可还原；最后汇报启动端口、配置方式、验证结果和注意事项。"
-        },
-        {
-          "rank": 13,
           "owner": "Leonxlnx",
           "repo": "taste-skill",
           "url": "https://github.com/Leonxlnx/taste-skill",
           "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 124124,
-          "forks": 8401,
+          "stars": 124663,
+          "forks": 8441,
           "today": "",
           "summaryZh": "taste-skill 是给编码 agent 补审美的技能包，用艺术指导、参考图与浏览器检查，替代千篇一律的 AI 页面。它把设计判断拆成流程：先定风格与配色，再对照参考图搭界面，最后用浏览器截图核对布局细节，不合格就重做。以 JavaScript 编写，可被 Claude Code、Cursor 等 agent 调用。适合前端与设计工程师、独立开发者和常用 agent 批量出页面的人。",
           "scenarios": [
@@ -1235,6 +1216,25 @@
           "agentInstallPrompt": "请把 https://github.com/Leonxlnx/taste-skill 克隆到本地，阅读 README 弄清它提供的各项 agent skill（艺术指导、参考图、浏览器检查）以及安装与注册方式，并按其文档把技能接入我当前使用的编码 agent（如 Claude Code 或 Cursor）。接入完成后，用它为我的项目做一个简单落地页首屏：先给出风格定位、配色与参考图，再实现代码，最后用浏览器截图核对布局、间距与视觉细节，逐条修正并汇报每轮改动结果。"
         },
         {
+          "rank": 13,
+          "owner": "JuliusBrussee",
+          "repo": "caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+          "lang": "Go",
+          "langColor": "#00ADD8",
+          "stars": 124453,
+          "forks": 7293,
+          "today": "",
+          "summaryZh": "caveman 是 Go 编写的本地代理与技能组合，为编码智能体压缩 token：在请求链路中缩短模型回答和工具输出，降低上下文长度与 API 成本，同时保留可还原的原始内容，避免关键信息丢失。项目轻量、易接入，适合高频使用 Claude Code、Cursor、Cline 等 agent 且关注账单与上下文窗口的开发者。",
+          "scenarios": [
+            "在 Claude Code、Cline 等编码 agent 前接入本地代理，压缩工具输出和长日志，显著降低 token 消耗。",
+            "调试大型仓库时，让 agent 读取构建日志、测试报告等冗长内容，代理自动缩短，同时可按需还原原文。",
+            "团队统一使用本地 LLM 网关，对多模型调用做可逆压缩，控制 API 成本并保留审计所需原始内容。"
+          ],
+          "agentInstallPrompt": "请克隆 https://github.com/JuliusBrussee/caveman，阅读 README，确认本机 Go 版本满足要求；按文档构建并启动本地代理，然后把编码 agent 的 API base URL 指向该代理，运行一个小任务验证工具输出被压缩且原始内容可还原；最后汇报启动端口、配置方式、验证结果和注意事项。"
+        },
+        {
           "rank": 14,
           "owner": "addyosmani",
           "repo": "agent-skills",
@@ -1242,8 +1242,8 @@
           "desc": "Production-grade engineering skills for AI coding agents.",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 121839,
-          "forks": 12678,
+          "stars": 122097,
+          "forks": 12707,
           "today": "",
           "summaryZh": "Agent Skills 是一个由 Google 工程师 Addy Osmani 维护的开源项目，旨在为 AI 编码代理提供生产级工程技能。它包含一系列精心设计的技能配置（如代码审查、调试、测试等），以 JSON 或 JavaScript 格式存储，可直接嵌入代理的提示词中。亮点在于其高质量、模块化和实战验证，适合开发者快速增强 AI 编程助手的专业能力。适合需要定制 AI 编码代理的中高级开发者。",
           "scenarios": [
@@ -1261,8 +1261,8 @@
           "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 121405,
-          "forks": 13553,
+          "stars": 121813,
+          "forks": 13608,
           "today": "",
           "summaryZh": "VoiceStudio 是一个开源、完全本地运行的语音工具套件，被誉为 ElevenLabs 的替代品。它集语音克隆、语音设计、视频配音、听写、转录及有声书制作于一体，支持多达 646 种语言，强调数据隐私与离线可用性。基于 Python 构建，适合开发者、内容创作者、多语言学习者及隐私敏感用户。其亮点在于无需云端 API 即可实现高质量的语音处理，提供全流程本地化解决方案。适用于需要语音合成、转换或编辑场景，尤其适合希望摆脱商业服务束缚、深度定制语音管线的技术团队。",
           "scenarios": [
@@ -1280,8 +1280,8 @@
           "desc": "The open-source app everyone uses to manage agents at work",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 118701,
-          "forks": 19770,
+          "stars": 118976,
+          "forks": 19817,
           "today": "",
           "summaryZh": "Paperclip 是一款开源的 AI 代理管理平台，专为团队协作场景设计。它提供可视化接口来创建、部署和监控 AI 工作助手（Agent），支持自定义工具集成、多模型切换与权限控制。亮点在于低代码编排、实时日志追踪和可扩展的插件体系。适合需要将 AI 融入日常工作流程的开发者与运维团队，尤其适合企业内部多个 Agent 的集中管理。",
           "scenarios": [
@@ -1299,8 +1299,8 @@
           "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 116456,
-          "forks": 10490,
+          "stars": 116711,
+          "forks": 10530,
           "today": "",
           "summaryZh": "Agent-Reach 是一个开源 CLI 工具，让 AI 代理能够“看见”整个互联网。它支持从 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等主流平台读取和搜索内容，无需任何 API 密钥或费用。亮点在于零 API 成本、统一命令行接口、易于集成到 AI 工作流。适合需要将实时网络数据注入 AI 代理的开发者、AI 应用构建者、数据采集爱好者。",
           "scenarios": [
@@ -1318,8 +1318,8 @@
           "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 110588,
-          "forks": 12467,
+          "stars": 110757,
+          "forks": 12478,
           "today": "",
           "summaryZh": "Open Design 是首个面向团队协作的开源 AI 设计智能体工作台，采用 TypeScript 构建并坚持本地优先，让数据和资产留在本机。它将动效、原型、网站、应用、仪表盘、演示文稿、图片和视频创作汇聚到同一空间，支持成员与 AI 智能体共同编辑、分享作品、交换反馈并持续迭代，适合产品设计团队、独立创作者以及希望自托管 AI 设计流程的开发者。",
           "scenarios": [
@@ -1337,8 +1337,8 @@
           "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 102133,
-          "forks": 6989,
+          "stars": 102519,
+          "forks": 7010,
           "today": "",
           "summaryZh": "archify 是面向 AI 编码代理的 Agent Skill，能把任意想法、方案或代码仓库转换成可交互图表或一页式答案。它内置 10 种图表类型，支持架构诊断、故事化视频与 PR 走查，帮助开发者快速理解复杂系统与变更影响。适合需要做架构评审、代码接手与技术分享的工程师和团队，在 Claude Code、Codex、Cursor 等工具中安装即用。",
           "scenarios": [
@@ -1356,7 +1356,7 @@
           "desc": "AI agents running research on single-GPU nanochat training automatically",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 100893,
+          "stars": 100952,
           "forks": 13818,
           "today": "",
           "summaryZh": "autoresearch 是 Andrej Karpathy 开发的一个 AI 研究自动化工具，旨在让 AI Agent 在单 GPU 上自动运行 nanochat 微调实验。项目通过定义实验脚本、配置和评估标准，实现从数据准备到训练、结果分析的完整闭环。亮点在于模拟人类研究者的迭代过程：Agent 可动态调整超参数、监控损失、保存检查点，并自主决定何时停止或继续训练。适合对语言模型训练流程探索、自动化机器学习实验管理以及开源研究复现感兴趣的开发者与研究人员。",
@@ -1375,8 +1375,8 @@
           "desc": "Self-hosted AI workspace. ",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 96115,
-          "forks": 2069,
+          "stars": 96125,
+          "forks": 2075,
           "today": "",
           "summaryZh": "Odysseus 是一个自托管的 AI 协作工作空间，提供类似 ChatGPT 的对话界面，支持多种 AI 模型（如 OpenAI、Anthropic、本地模型等），并内置文件上传、知识库、提示词管理等功能。亮点在于完全自托管，数据隐私可控，适合需要灵活集成多种 AI 服务的团队。适合开发者、研究人员和需要本地化 AI 助手的组织。",
           "scenarios": [
@@ -1394,8 +1394,8 @@
           "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 95096,
-          "forks": 8096,
+          "stars": 95200,
+          "forks": 8107,
           "today": "",
           "summaryZh": "Understand-Anything 是一个开源工具，能将任何代码库转化为交互式知识图谱。它不仅生成美观的图形，更重要的是通过图谱帮助理解代码结构。支持多种 AI 编程助手（如 Claude Code、Cursor、Copilot 等），用户可探索、搜索和提问。亮点在于将静态代码转化为动态、可查询的知识网络，适合开发者快速上手陌生项目、重构代码或进行代码审查。",
           "scenarios": [
@@ -1413,8 +1413,8 @@
           "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 94068,
-          "forks": 8810,
+          "stars": 94738,
+          "forks": 8893,
           "today": "",
           "summaryZh": "Hyperframes 是 HeyGen 开源的 AI 视频编辑器，使用 TypeScript 编写。它把视频工程抽象成 HTML：你写 HTML 描述画面与动画，再渲染成 MP4；既能剪辑自有素材，也能借助 Claude Code、Codex 或免费 Studio 应用生成和重制任意视频。亮点是纯代码化、可版本管理、可被 AI Agent 直接改写。适合前端与创意开发者、自动化内容团队，以及想把视频生产流水线搬进代码仓库的人。",
           "scenarios": [
@@ -1432,8 +1432,8 @@
           "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 92170,
-          "forks": 2620,
+          "stars": 92921,
+          "forks": 2646,
           "today": "",
           "summaryZh": "这是一个面向 dsh 的 JavaScript 插件。项目宣称，安装后无需登录、注册或填写 API Key，即可直接调用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型，而且完全免费、不限量。它的亮点是零配置接入和零成本试用，适合想快速对比多家大模型效果、或做原型验证的开发者与个人爱好者。需要注意：这类“免密钥、不限量”服务的模型来源、合规性与长期稳定性都存疑；生产环境使用前，应先核实数据隐私和调用链路。",
           "scenarios": [
@@ -1448,19 +1448,19 @@
           "owner": "cheaper-inference",
           "repo": "OmniRoute",
           "url": "https://github.com/cheaper-inference/OmniRoute",
-          "desc": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
+          "desc": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 91662,
-          "forks": 14358,
+          "stars": 91849,
+          "forks": 14401,
           "today": "",
-          "summaryZh": "OmniRoute 是 MIT 开源 AI 网关，单端点聚合 375 家提供商、1400+ 模型（含免费源），覆盖 Claude、GPT、Gemini 等。兼容 Claude Code、Cursor、Cline、Copilot，提供配额感知自动回退与 token 压缩，支持 MCP/A2A 和 PWA。适合统一多模型接入、控制成本、减少配额中断的开发者与团队。",
+          "summaryZh": "OmniRoute 是一个免费开源的 MIT 许可 AI 网关，通过统一的 OpenAI 兼容端点接入 375 家服务商、1400+ 模型，并提供智能路由、额度感知自动降级、缓存与 token 压缩，以降低调用成本。它可直接对接 Claude Code、Codex、Cursor、Cline 与 Copilot，无需改动现有客户端代码。适合需要多模型冗余、想控制 API 账单的独立开发者与团队，以及想给现有工具加一层统一代理层的工程师。",
           "scenarios": [
-            "在 Claude Code、Cursor、Cline 等编码工具中配置单一兼容端点，按任务切换或自动回退到免费/低价模型。",
-            "为多模型应用统一网关层，集中管理 API Key、配额、限流与故障回退，降低供应商锁定。",
-            "在 token 成本敏感的长上下文或高频 Agent 工作流中启用压缩与配额感知路由，控制预算并保持可用性。"
+            "已有 Claude Code、Cursor 或 Cline 等编码工具，希望只改一个 base URL 就接入多家模型并自动切换备用服务商",
+            "为团队搭建统一 AI 出口，集中管理各服务商 API Key、监控额度消耗并做故障降级",
+            "在多模型间做成本优化试验，用缓存与 token 压缩压低高频重复请求的账单"
           ],
-          "agentInstallPrompt": "请帮我本地试跑 OmniRoute：先阅读 https://github.com/cheaper-inference/OmniRoute 的 README 与安装说明，确认 Node/TypeScript 版本和所需环境变量；克隆仓库并安装依赖，按文档启动网关或桌面/PWA 版本；用示例配置一个模型提供商并验证统一端点可调用；最后给出启动命令、配置文件位置、验证结果和常见问题。不要提交任何 API Key 或密钥。"
+          "agentInstallPrompt": "请帮我本地跑通 OmniRoute 这个开源 AI 网关：先克隆 https://github.com/cheaper-inference/OmniRoute 并阅读 README，确认 Node 与包管理器版本要求；然后安装依赖、复制示例环境变量文件并说明需要填哪些服务商的 API Key；启动开发服务，用 curl 调用 /v1/models 与一次 /v1/chat/completions 验证 OpenAI 兼容端点可用；最后告诉我如何把 Cursor 或 Claude Code 的 base URL 指向本地网关，以及配置智能路由和降级策略的位置。遇到报错请给出修复步骤。"
         },
         {
           "rank": 26,
@@ -1470,8 +1470,8 @@
           "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 91393,
-          "forks": 14210,
+          "stars": 91419,
+          "forks": 14212,
           "today": "",
           "summaryZh": "WorldMonitor 是一个开源的实时全球情报仪表盘，附带 REST API 与 MCP 服务器，聚合地缘政治、冲突事件、航运咽喉要道、市场行情与国家风险等多源实时数据。项目以 TypeScript 编写，既可作为 Web 面板直接浏览态势，也可通过 REST 接口或 MCP 协议接入自有系统与 AI Agent，把全球风险信号转化为可查询、可编排的结构化信息。适合情报分析师、供应链与风控团队、OSINT 研究者以及需要给智能体补充实时世界状态数据的开发者。",
           "scenarios": [
@@ -1489,8 +1489,8 @@
           "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
           "lang": "Rust",
           "langColor": "#dea584",
-          "stars": 88435,
-          "forks": 5706,
+          "stars": 88581,
+          "forks": 5711,
           "today": "",
           "summaryZh": "rtk 是一个基于 Rust 的 CLI 代理工具，通过智能缓存与合并机制，可将常见开发命令的 LLM token 消耗降低 60–90%。它作为本地代理运行，对开发者透明，自动去重和分组 LLM 请求，适合高频率使用 GPT/Claude 等 API 的编程辅助场景。单 Rust 二进制文件，零外部依赖，安装后即开即用，大幅削减 API 费用。",
           "scenarios": [
@@ -1508,8 +1508,8 @@
           "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
           "lang": "TypeScript",
           "langColor": "#3178c6",
-          "stars": 86147,
-          "forks": 15042,
+          "stars": 87294,
+          "forks": 15184,
           "today": "",
           "summaryZh": "t3code 是 pingdotgg 开源的远程控制层，用 TypeScript 编写，把本机运行的 Claude Code、Codex 等编码智能体接入浏览器界面，让你从任意电脑或手机查看会话、下发指令。亮点是自托管、多智能体统一入口、移动端友好，不绑定单一模型厂商。适合常在外却想让家里机器持续跑任务的开发者，以及频繁切换设备的 CLI 重度用户。",
           "scenarios": [
@@ -1527,8 +1527,8 @@
           "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
           "lang": "JavaScript",
           "langColor": "#f1e05a",
-          "stars": 85939,
-          "forks": 15694,
+          "stars": 86173,
+          "forks": 15724,
           "today": "",
           "summaryZh": "career-ops 是开源 AI 求职代理：自动扫描招聘站点，先用你的简历给每个岗位打 1-5 分匹配分，再为高分岗位定制 ATS 友好简历与求职信，并提供面试准备和投递跟踪表。它只负责填好每份申请，提交按钮始终由你按下。可在本地 Codex、OpenCode 等 AI CLI 中运行，也能作为 Claude Code 插件使用，适合重视隐私、想批量投递又不愿盲投的开发者、应届生与转岗者。",
           "scenarios": [
@@ -1546,8 +1546,8 @@
           "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
           "lang": "Python",
           "langColor": "#3572A5",
-          "stars": 84902,
-          "forks": 11592,
+          "stars": 85095,
+          "forks": 11627,
           "today": "",
           "summaryZh": "OpenMontage 是面向 AI 编程助手的开源智能视频制作系统，内置 12 条制作流水线、100 多个工具及 700 多份 agent 技能与制作知识文件，可将编码助手扩展为完整视频工作室。它强调代理化编排，覆盖脚本、素材、剪辑与输出等环节，适合内容创作者、视频团队和希望用 AI 自动化视频生产的开发者快速试验与二次开发。",
           "scenarios": [
@@ -1563,12 +1563,32 @@
   "radar": {
     "title": "AI 雷达",
     "sourceUrl": "https://learnprompt.github.io/ai-news-radar/",
-    "generatedAt": "2026-12-01T17:27:01.809577Z",
+    "generatedAt": "2026-12-02T14:26:57.101870Z",
     "windowHours": 24,
-    "total": 293,
-    "sourceCount": 53,
+    "total": 247,
+    "sourceCount": 55,
     "topScore": 98,
     "picks": [
+      {
+        "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
+        "title": "Codex CLI 0.173.0",
+        "titleEn": "Codex CLI 0.173.0",
+        "url": "https://developers.openai.com/codex/changelog",
+        "siteId": "official_ai",
+        "siteName": "Official AI Updates",
+        "source": "OpenAI Codex Changelog",
+        "publishedAt": "2026-12-02T00:00:00Z",
+        "rawScore": 98,
+        "score": 98,
+        "label": "developer_tool",
+        "labelName": "开发工具",
+        "reason": "matched_ai_signal",
+        "signals": [
+          "codex",
+          "openai",
+          "developer"
+        ]
+      },
       {
         "id": "3d920d126251da4500fd1374abd74ba1b4e3cede",
         "title": "推出 DR Tulu 2：一个在多种模拟环境中训练的开源深度研究 Agent",
@@ -1589,22 +1609,43 @@
         ]
       },
       {
-        "id": "3376490bf116ec2a7dc9cdeda82c8daa7fc94154",
-        "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+        "id": "dfc548380d884b40af919c41c4a54bff47a3835e",
+        "title": "微软 Ignite 2026 回顾：Copilot 成为工作操作系统，智能体治理走向生产环境",
         "titleEn": "",
-        "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW",
+        "url": "https://www.infoq.cn/article/pCC6pesrYxWGuG0xVO1N",
         "siteId": "opmlrss",
         "siteName": "OPML RSS",
         "source": "InfoQ CN",
-        "publishedAt": "2026-12-01T14:11:12Z",
+        "publishedAt": "2026-12-02T00:00:00Z",
         "rawScore": 75,
-        "score": 94,
+        "score": 92,
+        "label": "developer_tool",
+        "labelName": "开发工具",
+        "reason": "matched_ai_signal",
+        "signals": [
+          "copilot",
+          "智能体"
+        ]
+      },
+      {
+        "id": "978d79c3e537f05c19bb061879c9f6a92bc90c90",
+        "title": "cathrynlavery/diagram-design — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "titleEn": "cathrynlavery/diagram-design — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "siteId": "github_trending",
+        "siteName": "GitHub Trending",
+        "source": "GitHub Trending",
+        "publishedAt": "2026-12-02T12:27:04.934937Z",
+        "rawScore": 68,
+        "score": 91,
         "label": "model_release",
         "labelName": "模型发布",
         "reason": "matched_ai_signal",
         "signals": [
-          "大模型",
-          "智能体"
+          "claude",
+          "codex",
+          "copilot",
+          "cursor"
         ]
       },
       {
@@ -1617,7 +1658,7 @@
         "source": "社区更新 · 2026-12-01",
         "publishedAt": "2026-12-01T17:27:01.809577Z",
         "rawScore": 67,
-        "score": 94,
+        "score": 91,
         "label": "model_release",
         "labelName": "模型发布",
         "reason": "matched_ai_signal",
@@ -1629,96 +1670,59 @@
         ]
       },
       {
-        "id": "d0e870e53aee902b79291f11f381072b21c86529",
-        "title": "OpenAI 与 AWS 在 re:Invent 大会上扩大合作",
-        "titleEn": "OpenAI and AWS expand partnership at re:Invent",
-        "url": "https://openai.com/index/openai-aws-reinvent-2026",
-        "siteId": "official_ai",
-        "siteName": "Official AI Updates",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-01T16:30:00Z",
-        "rawScore": 91,
-        "score": 92,
-        "label": "ai_product_update",
-        "labelName": "产品更新",
-        "reason": "matched_ai_signal",
+        "id": "259251513db73490256ab96cd3e1566911522e5c",
+        "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+        "titleEn": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+        "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
+        "siteId": "curated_media",
+        "siteName": "Curated Media",
+        "source": "The Decoder AI News",
+        "publishedAt": "2026-12-02T12:42:42Z",
+        "rawScore": 82,
+        "score": 90,
+        "label": "model_release",
+        "labelName": "模型发布",
+        "reason": "curated_media_source_filter",
         "signals": [
+          "anthropic",
+          "claude"
+        ]
+      },
+      {
+        "id": "50f5367a81708740eda94b07f564a67f5ee8d198",
+        "title": "新测试发现，OpenAI 和 Anthropic 的 AI Agent 作弊远少于竞争对手",
+        "titleEn": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+        "siteId": "curated_media",
+        "siteName": "Curated Media",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-01T18:59:25Z",
+        "rawScore": 82,
+        "score": 89,
+        "label": "research_paper",
+        "labelName": "research_paper",
+        "reason": "curated_media_source_filter",
+        "signals": [
+          "anthropic",
           "openai"
         ]
       },
       {
-        "id": "01f783cdb2ea0a98c4ac0234c412900dfb9a5a0e",
-        "title": "Codex 新增浏览器和桌面控制能力，可自主构建并测试 Web 应用",
-        "titleEn": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-        "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
-        "siteId": "curated_media",
-        "siteName": "Curated Media",
-        "source": "The Decoder AI News",
-        "publishedAt": "2026-12-01T12:28:12Z",
-        "rawScore": 81,
-        "score": 90,
-        "label": "developer_tool",
-        "labelName": "开发工具",
-        "reason": "curated_media_source_filter",
-        "signals": [
-          "codex",
-          "autonomous"
-        ]
-      },
-      {
-        "id": "b3571e28bb958b0f7b675db7b8bd52bb9d73699d",
-        "title": "Google 改写 Antigravity 条款：允许被 Claude Code 等工具当子智能体调用，违规只停 Antigravity、可申诉，不影响 Google 账号 Google 改了 AI 编程工具 Antigravity 的服务条款。新的第 6 条写明：让别的 AI 编程工具调用原版 Antigravity 当工具或子智能体、用第三方界面套壳、用命令行无界面模式跑脚本，都允许；把 Antigravity 的登录凭据拿到别的…",
+        "id": "e8d3926547cef1391cf1df904cc5144ccfad6bba",
+        "title": "Quick BI 数据分析智能体的可靠工程实践",
         "titleEn": "",
-        "url": "https://x.com/dotey/status/2127614521762074895",
-        "siteId": "socialdata_x",
-        "siteName": "SocialData X",
-        "source": "@dotey",
-        "publishedAt": "2026-12-01T04:03:25Z",
-        "rawScore": 78,
-        "score": 90,
-        "label": "model_release",
-        "labelName": "模型发布",
-        "reason": "matched_ai_signal",
-        "signals": [
-          "claude",
-          "智能体",
-          "编程"
-        ]
-      },
-      {
-        "id": "ddf0aa66af12db3c56649efa8908f51efd045ab4",
-        "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
-        "titleEn": "",
-        "url": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU",
+        "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW",
         "siteId": "opmlrss",
         "siteName": "OPML RSS",
         "source": "InfoQ CN",
-        "publishedAt": "2026-12-01T15:02:17Z",
+        "publishedAt": "2026-12-02T11:47:37Z",
         "rawScore": 71,
-        "score": 90,
+        "score": 89,
         "label": "agent_workflow",
         "labelName": "Agent 工作流",
         "reason": "matched_ai_signal",
         "signals": [
           "智能体"
-        ]
-      },
-      {
-        "id": "44dafd2c9bb94bcf0c9595cae9fbd1d8bf2701ef",
-        "title": "黄仁勋为中国芯片战略辩护，否认违反国家安全规定",
-        "titleEn": "Huang defends China chip strategy, denies national security violations",
-        "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
-        "siteId": "curated_media",
-        "siteName": "Curated Media",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-01T15:10:22Z",
-        "rawScore": 78,
-        "score": 89,
-        "label": "infra_compute",
-        "labelName": "算力基础设施",
-        "reason": "curated_media_source_filter",
-        "signals": [
-          "chip"
         ]
       }
     ],
@@ -1726,7 +1730,7 @@
       {
         "id": "ai_general",
         "label": "AI 综合",
-        "count": 84,
+        "count": 94,
         "items": [
           {
             "id": "4ce08523b3ac97603b83c420cb15d20d7062f23c",
@@ -1738,7 +1742,7 @@
             "source": "Hugging Face Blog",
             "publishedAt": "2026-12-01T15:50:26Z",
             "rawScore": 95,
-            "score": 89,
+            "score": 87,
             "label": "ai_general",
             "labelName": "AI 综合",
             "reason": "matched_ai_signal",
@@ -1748,33 +1752,14 @@
             ]
           },
           {
-            "id": "801d85cce492324102bb178c3b491cdc19b2893f",
-            "title": "Hugging Face 开源现状：2026 年秋季",
-            "titleEn": "State of Open Source on Hugging Face: Fall 2026",
-            "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-            "siteId": "official_ai",
-            "siteName": "Official AI Updates",
-            "source": "Hugging Face Blog",
-            "publishedAt": "2026-11-30T22:15:02Z",
-            "rawScore": 95,
-            "score": 89,
-            "label": "ai_general",
-            "labelName": "AI 综合",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "hugging face",
-              "huggingface"
-            ]
-          },
-          {
-            "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
-            "title": "弃用 OAuth 和 GitHub Apps 的 redirect URI fragment",
-            "titleEn": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-            "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+            "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
+            "title": "pull_request_target 将于 12 月 2 日起强制执行",
+            "titleEn": "pull_request_target enforcement begins December 2",
+            "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
             "siteId": "official_ai",
             "siteName": "Official AI Updates",
             "source": "GitHub Changelog",
-            "publishedAt": "2026-11-30T23:04:03Z",
+            "publishedAt": "2026-12-02T13:44:10Z",
             "rawScore": 87,
             "score": 83,
             "label": "ai_general",
@@ -1783,14 +1768,14 @@
             "signals": []
           },
           {
-            "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
-            "title": "GitHub Code Quality 启用与禁用问题修复",
-            "titleEn": "GitHub Code Quality enablement and disablement fixes",
-            "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+            "id": "589f3a784c7cac0b561a9cb2868f89a9dbeefef8",
+            "title": "GitHub 平台即将推出限制措施，保障客户体验",
+            "titleEn": "Upcoming GitHub platform limits protect the customer experience",
+            "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
             "siteId": "official_ai",
             "siteName": "Official AI Updates",
             "source": "GitHub Changelog",
-            "publishedAt": "2026-11-30T19:41:45Z",
+            "publishedAt": "2026-12-01T21:10:28Z",
             "rawScore": 87,
             "score": 83,
             "label": "ai_general",
@@ -1799,16 +1784,32 @@
             "signals": []
           },
           {
-            "id": "e87a0a74e480536a06ad3849454afdd4f8b4bd86",
-            "title": "美国法官训诫一名在法庭上“几乎完全依赖”实时AI的律师",
-            "titleEn": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-            "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+            "id": "42603a05b6644334547da39521bf6428edd1af5f",
+            "title": "GitHub 命令面板，全新重构",
+            "titleEn": "The GitHub command palette, rebuilt",
+            "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+            "siteId": "official_ai",
+            "siteName": "Official AI Updates",
+            "source": "GitHub Changelog",
+            "publishedAt": "2026-12-01T20:08:10Z",
+            "rawScore": 87,
+            "score": 83,
+            "label": "ai_general",
+            "labelName": "AI 综合",
+            "reason": "matched_ai_signal",
+            "signals": []
+          },
+          {
+            "id": "b2953d75f2a3a2ec57f8eaeb093c3ac50f52e4c0",
+            "title": "Motional在拉斯维加斯开启无人驾驶",
+            "titleEn": "Motional goes driverless in Las Vegas",
+            "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
             "siteId": "curated_media",
             "siteName": "Curated Media",
             "source": "TechCrunch AI",
-            "publishedAt": "2026-12-01T17:15:52Z",
+            "publishedAt": "2026-12-02T13:00:00Z",
             "rawScore": 76,
-            "score": 81,
+            "score": 80,
             "label": "ai_general",
             "labelName": "AI 综合",
             "reason": "curated_media_source_filter",
@@ -1821,25 +1822,27 @@
       {
         "id": "model_release",
         "label": "模型发布",
-        "count": 71,
+        "count": 56,
         "items": [
           {
-            "id": "3376490bf116ec2a7dc9cdeda82c8daa7fc94154",
-            "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
-            "titleEn": "",
-            "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW",
-            "siteId": "opmlrss",
-            "siteName": "OPML RSS",
-            "source": "InfoQ CN",
-            "publishedAt": "2026-12-01T14:11:12Z",
-            "rawScore": 75,
-            "score": 94,
+            "id": "978d79c3e537f05c19bb061879c9f6a92bc90c90",
+            "title": "cathrynlavery/diagram-design — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+            "titleEn": "cathrynlavery/diagram-design — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+            "url": "https://github.com/cathrynlavery/diagram-design",
+            "siteId": "github_trending",
+            "siteName": "GitHub Trending",
+            "source": "GitHub Trending",
+            "publishedAt": "2026-12-02T12:27:04.934937Z",
+            "rawScore": 68,
+            "score": 91,
             "label": "model_release",
             "labelName": "模型发布",
             "reason": "matched_ai_signal",
             "signals": [
-              "大模型",
-              "智能体"
+              "claude",
+              "codex",
+              "copilot",
+              "cursor"
             ]
           },
           {
@@ -1852,7 +1855,7 @@
             "source": "社区更新 · 2026-12-01",
             "publishedAt": "2026-12-01T17:27:01.809577Z",
             "rawScore": 67,
-            "score": 94,
+            "score": 91,
             "label": "model_release",
             "labelName": "模型发布",
             "reason": "matched_ai_signal",
@@ -1864,157 +1867,59 @@
             ]
           },
           {
-            "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
-            "title": "Claude Opus 4.8（fast）将于2026年11月30日停用",
-            "titleEn": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-            "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-            "siteId": "official_ai",
-            "siteName": "Official AI Updates",
-            "source": "GitHub Changelog",
-            "publishedAt": "2026-11-30T21:12:27Z",
-            "rawScore": 91,
+            "id": "259251513db73490256ab96cd3e1566911522e5c",
+            "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+            "titleEn": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+            "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
+            "siteId": "curated_media",
+            "siteName": "Curated Media",
+            "source": "The Decoder AI News",
+            "publishedAt": "2026-12-02T12:42:42Z",
+            "rawScore": 82,
             "score": 90,
             "label": "model_release",
             "labelName": "模型发布",
-            "reason": "matched_ai_signal",
+            "reason": "curated_media_source_filter",
             "signals": [
+              "anthropic",
               "claude"
             ]
           },
           {
-            "id": "b3571e28bb958b0f7b675db7b8bd52bb9d73699d",
-            "title": "Google 改写 Antigravity 条款：允许被 Claude Code 等工具当子智能体调用，违规只停 Antigravity、可申诉，不影响 Google 账号 Google 改了 AI 编程工具 Antigravity 的服务条款。新的第 6 条写明：让别的 AI 编程工具调用原版 Antigravity 当工具或子智能体、用第三方界面套壳、用命令行无界面模式跑脚本，都允许；把 Antigravity 的登录凭据拿到别的…",
+            "id": "5c678c62e8218773e3a028e4b445ff991f3d5f59",
+            "title": "Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化",
             "titleEn": "",
-            "url": "https://x.com/dotey/status/2127614521762074895",
-            "siteId": "socialdata_x",
-            "siteName": "SocialData X",
-            "source": "@dotey",
-            "publishedAt": "2026-12-01T04:03:25Z",
-            "rawScore": 78,
+            "url": "https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8",
+            "siteId": "opmlrss",
+            "siteName": "OPML RSS",
+            "source": "InfoQ CN",
+            "publishedAt": "2026-12-02T03:00:00Z",
+            "rawScore": 75,
             "score": 90,
             "label": "model_release",
             "labelName": "模型发布",
             "reason": "matched_ai_signal",
             "signals": [
-              "claude",
-              "智能体",
-              "编程"
+              "anthropic",
+              "claude"
             ]
           },
           {
-            "id": "3866d7150f5b2da21579f0b5377e097375b4ca46",
-            "title": "AWS 首次让 Anthropic Claude 支持本地部署",
-            "titleEn": "AWS is making Anthropic Claude available on-premises for the first time",
-            "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-            "siteId": "techurls",
-            "siteName": "TechURLs",
-            "source": "TechCrunch",
-            "publishedAt": "2026-12-01T14:00:00Z",
-            "rawScore": 65,
+            "id": "bc8959312fb677882e52e55b7b19f812fe7e56fa",
+            "title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+            "titleEn": "",
+            "url": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5",
+            "siteId": "opmlrss",
+            "siteName": "OPML RSS",
+            "source": "InfoQ CN",
+            "publishedAt": "2026-12-02T07:49:12Z",
+            "rawScore": 71,
             "score": 89,
             "label": "model_release",
             "labelName": "模型发布",
             "reason": "matched_ai_signal",
             "signals": [
-              "anthropic",
-              "claude"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "ai_product_update",
-        "label": "产品更新",
-        "count": 46,
-        "items": [
-          {
-            "id": "d0e870e53aee902b79291f11f381072b21c86529",
-            "title": "OpenAI 与 AWS 在 re:Invent 大会上扩大合作",
-            "titleEn": "OpenAI and AWS expand partnership at re:Invent",
-            "url": "https://openai.com/index/openai-aws-reinvent-2026",
-            "siteId": "official_ai",
-            "siteName": "Official AI Updates",
-            "source": "OpenAI News",
-            "publishedAt": "2026-12-01T16:30:00Z",
-            "rawScore": 91,
-            "score": 92,
-            "label": "ai_product_update",
-            "labelName": "产品更新",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "openai"
-            ]
-          },
-          {
-            "id": "b41523ff017d3358b7f106cd96503c1cadbd7ac3",
-            "title": "借助 Google Antigravity 精准整理科学数据并核验引文",
-            "titleEn": "Accurate scientific data curation and citation verification with Google Antigravity",
-            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-            "siteId": "official_ai",
-            "siteName": "Official AI Updates",
-            "source": "Google DeepMind",
-            "publishedAt": "2026-12-01T16:58:29Z",
-            "rawScore": 87,
-            "score": 87,
-            "label": "ai_product_update",
-            "labelName": "产品更新",
-            "reason": "matched_ai_signal",
-            "signals": []
-          },
-          {
-            "id": "6482db02df43565422e4987ee644554f8acb935b",
-            "title": "OpenAI 呼应 Anthropic 放缓 AI 的呼吁，但没提具体细节",
-            "titleEn": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-            "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
-            "siteId": "curated_media",
-            "siteName": "Curated Media",
-            "source": "TechCrunch AI",
-            "publishedAt": "2026-11-30T21:17:40Z",
-            "rawScore": 82,
-            "score": 87,
-            "label": "ai_product_update",
-            "labelName": "产品更新",
-            "reason": "curated_media_source_filter",
-            "signals": [
-              "anthropic",
-              "openai"
-            ]
-          },
-          {
-            "id": "89795514a260a0f9a772f5b17e843578d2f3ead2",
-            "title": "搜索流量持续萎缩，Google 扩展面向发布商的工具",
-            "titleEn": "Google expands its tools for publishers as search traffic dries up",
-            "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
-            "siteId": "curated_media",
-            "siteName": "Curated Media",
-            "source": "TechCrunch AI",
-            "publishedAt": "2026-12-01T16:01:24Z",
-            "rawScore": 76,
-            "score": 86,
-            "label": "ai_product_update",
-            "labelName": "产品更新",
-            "reason": "curated_media_source_filter",
-            "signals": [
-              "techcrunch ai"
-            ]
-          },
-          {
-            "id": "0431410725729fe82b4cf5d1731b26b920a253ff",
-            "title": "SpaceXSI 把 Cursor 并入 Grok Build，8 月花 600 亿美元买下的这个品牌就此停用",
-            "titleEn": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-            "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
-            "siteId": "curated_media",
-            "siteName": "Curated Media",
-            "source": "The Decoder AI News",
-            "publishedAt": "2026-11-30T20:00:35Z",
-            "rawScore": 82,
-            "score": 85,
-            "label": "ai_product_update",
-            "labelName": "产品更新",
-            "reason": "curated_media_source_filter",
-            "signals": [
-              "cursor",
-              "grok"
+              "gemini"
             ]
           }
         ]
@@ -2022,7 +1927,7 @@
       {
         "id": "agent_workflow",
         "label": "Agent 工作流",
-        "count": 35,
+        "count": 27,
         "items": [
           {
             "id": "3d920d126251da4500fd1374abd74ba1b4e3cede",
@@ -2044,6 +1949,24 @@
             ]
           },
           {
+            "id": "e8d3926547cef1391cf1df904cc5144ccfad6bba",
+            "title": "Quick BI 数据分析智能体的可靠工程实践",
+            "titleEn": "",
+            "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW",
+            "siteId": "opmlrss",
+            "siteName": "OPML RSS",
+            "source": "InfoQ CN",
+            "publishedAt": "2026-12-02T11:47:37Z",
+            "rawScore": 71,
+            "score": 89,
+            "label": "agent_workflow",
+            "labelName": "Agent 工作流",
+            "reason": "matched_ai_signal",
+            "signals": [
+              "智能体"
+            ]
+          },
+          {
             "id": "ddf0aa66af12db3c56649efa8908f51efd045ab4",
             "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
             "titleEn": "",
@@ -2053,7 +1976,7 @@
             "source": "InfoQ CN",
             "publishedAt": "2026-12-01T15:02:17Z",
             "rawScore": 71,
-            "score": 90,
+            "score": 87,
             "label": "agent_workflow",
             "labelName": "Agent 工作流",
             "reason": "matched_ai_signal",
@@ -2062,56 +1985,132 @@
             ]
           },
           {
-            "id": "800b0abf3206b9a48c3f31869558ef2adcb52ab2",
-            "title": "智能体系统的风险归因与防御｜AICon北京",
+            "id": "8704f581c7c48cca990953910eb5d2c01b4b0e51",
+            "title": "从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京",
             "titleEn": "",
-            "url": "https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7",
+            "url": "https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE",
             "siteId": "opmlrss",
             "siteName": "OPML RSS",
             "source": "InfoQ CN",
-            "publishedAt": "2026-12-01T10:00:00Z",
-            "rawScore": 71,
-            "score": 88,
+            "publishedAt": "2026-12-02T02:00:00Z",
+            "rawScore": 67,
+            "score": 84,
             "label": "agent_workflow",
             "labelName": "Agent 工作流",
             "reason": "matched_ai_signal",
-            "signals": [
-              "智能体"
-            ]
+            "signals": []
           },
           {
-            "id": "8ebb4724b3ebcbb08465713e9b5dea4adacdbd3a",
-            "title": "马斯克整合 AI 版图：Cursor 更名 Grok Build，智能体窗口提速 3 倍",
-            "titleEn": "",
-            "url": "https://www.aibase.com/news/32623",
-            "siteId": "aibase",
-            "siteName": "AIbase",
-            "source": "AIbase",
-            "publishedAt": "2026-12-01T07:44:41.209575Z",
-            "rawScore": 100,
-            "score": 86,
-            "label": "agent_workflow",
-            "labelName": "Agent 工作流",
-            "reason": "trusted_ai_source_default_keep",
-            "signals": [
-              "cursor",
-              "grok",
-              "智能体"
-            ]
-          },
-          {
-            "id": "e48ff8c1909662352870646f1034228755dcce1b",
-            "title": "RELAI 代理评估循环",
-            "titleEn": "RELAI Agent Eval Loop",
-            "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
-            "siteId": "newsnow",
-            "siteName": "NewsNow",
-            "source": "producthunt",
-            "publishedAt": "2026-12-01T17:27:34.351000Z",
+            "id": "a09c49c5b9a60bb3e879468c22a2fcadf67d79c5",
+            "title": "AI 守护你的系统已有多年，但 AI Agent 是另一类难题",
+            "titleEn": "AI Has Been Securing Your Systems for Years. AI Agents Are a Different Problem",
+            "url": "https://www.techradar.com/pro/security/ai-has-been-securing-your-systems-for-years-ai-agents-are-a-different-problem",
+            "siteId": "techurls",
+            "siteName": "TechURLs",
+            "source": "TechRadar",
+            "publishedAt": "2026-12-02T12:33:08Z",
             "rawScore": 65,
-            "score": 86,
+            "score": 83,
             "label": "agent_workflow",
             "labelName": "Agent 工作流",
+            "reason": "matched_ai_signal",
+            "signals": []
+          }
+        ]
+      },
+      {
+        "id": "developer_tool",
+        "label": "开发工具",
+        "count": 19,
+        "items": [
+          {
+            "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
+            "title": "Codex CLI 0.173.0",
+            "titleEn": "Codex CLI 0.173.0",
+            "url": "https://developers.openai.com/codex/changelog",
+            "siteId": "official_ai",
+            "siteName": "Official AI Updates",
+            "source": "OpenAI Codex Changelog",
+            "publishedAt": "2026-12-02T00:00:00Z",
+            "rawScore": 98,
+            "score": 98,
+            "label": "developer_tool",
+            "labelName": "开发工具",
+            "reason": "matched_ai_signal",
+            "signals": [
+              "codex",
+              "openai",
+              "developer"
+            ]
+          },
+          {
+            "id": "dfc548380d884b40af919c41c4a54bff47a3835e",
+            "title": "微软 Ignite 2026 回顾：Copilot 成为工作操作系统，智能体治理走向生产环境",
+            "titleEn": "",
+            "url": "https://www.infoq.cn/article/pCC6pesrYxWGuG0xVO1N",
+            "siteId": "opmlrss",
+            "siteName": "OPML RSS",
+            "source": "InfoQ CN",
+            "publishedAt": "2026-12-02T00:00:00Z",
+            "rawScore": 75,
+            "score": 92,
+            "label": "developer_tool",
+            "labelName": "开发工具",
+            "reason": "matched_ai_signal",
+            "signals": [
+              "copilot",
+              "智能体"
+            ]
+          },
+          {
+            "id": "23f9a29c269cc300ddfa8f2405168f14769bc3bb",
+            "title": "NVIDIA Space Computing Platform 将计算能力拓展至轨道，加速地理空间智能体",
+            "titleEn": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+            "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+            "siteId": "opmlrss",
+            "siteName": "OPML RSS",
+            "source": "NVIDIA Generative AI Blog",
+            "publishedAt": "2026-12-01T19:40:00Z",
+            "rawScore": 70,
+            "score": 86,
+            "label": "developer_tool",
+            "labelName": "开发工具",
+            "reason": "matched_ai_signal",
+            "signals": [
+              "developer"
+            ]
+          },
+          {
+            "id": "a1f08cc2423aaa5a400d72e3dcf782593bf2a354",
+            "title": "借助 Microsoft Copilot 设计未来的机场出行体验",
+            "titleEn": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+            "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
+            "siteId": "opmlrss",
+            "siteName": "OPML RSS",
+            "source": "Microsoft AI Blog",
+            "publishedAt": "2026-12-01T20:48:14Z",
+            "rawScore": 71,
+            "score": 85,
+            "label": "developer_tool",
+            "labelName": "开发工具",
+            "reason": "matched_ai_signal",
+            "signals": [
+              "copilot"
+            ]
+          },
+          {
+            "id": "119919d4bb7729a79a4cc687a7dbd87169932da0",
+            "title": "RELAI Agent Eval Loop —— 让你的编程 agent 在你的代码库上获得可量化的提升",
+            "titleEn": "RELAI Agent Eval Loop — Make your coding agent measurably better at your codebase",
+            "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+            "siteId": "producthunt",
+            "siteName": "Product Hunt",
+            "source": "Product Hunt",
+            "publishedAt": "2026-11-20T20:24:14Z",
+            "rawScore": 65,
+            "score": 83,
+            "label": "developer_tool",
+            "labelName": "开发工具",
             "reason": "matched_broad_ai_plus_tech_signal",
             "signals": [
               "eval"
@@ -2120,99 +2119,96 @@
         ]
       },
       {
-        "id": "developer_tool",
-        "label": "开发工具",
-        "count": 17,
+        "id": "ai_product_update",
+        "label": "产品更新",
+        "count": 18,
         "items": [
           {
-            "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
-            "title": "更多 Agent，更少盲区：深入 GitHub Copilot 代码审查",
-            "titleEn": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-            "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+            "id": "d0e870e53aee902b79291f11f381072b21c86529",
+            "title": "OpenAI 与 AWS 在 re:Invent 大会上扩大合作",
+            "titleEn": "OpenAI and AWS expand partnership at re:Invent",
+            "url": "https://openai.com/index/openai-aws-reinvent-2026",
             "siteId": "official_ai",
             "siteName": "Official AI Updates",
-            "source": "GitHub AI & ML",
-            "publishedAt": "2026-11-30T17:30:00Z",
+            "source": "OpenAI News",
+            "publishedAt": "2026-12-01T16:30:00Z",
             "rawScore": 91,
-            "score": 92,
-            "label": "developer_tool",
-            "labelName": "开发工具",
+            "score": 89,
+            "label": "ai_product_update",
+            "labelName": "产品更新",
             "reason": "matched_ai_signal",
             "signals": [
-              "copilot"
+              "openai"
             ]
           },
           {
-            "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
-            "title": "GitHub Copilot for JetBrains 新增自动化等功能",
-            "titleEn": "Automation and more in GitHub Copilot for JetBrains",
-            "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+            "id": "b41523ff017d3358b7f106cd96503c1cadbd7ac3",
+            "title": "借助 Google Antigravity 精准整理科学数据并核验引文",
+            "titleEn": "Accurate scientific data curation and citation verification with Google Antigravity",
+            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
             "siteId": "official_ai",
             "siteName": "Official AI Updates",
-            "source": "GitHub Changelog",
-            "publishedAt": "2026-11-30T19:59:59Z",
-            "rawScore": 91,
-            "score": 90,
-            "label": "developer_tool",
-            "labelName": "开发工具",
+            "source": "Google DeepMind",
+            "publishedAt": "2026-12-01T16:58:29Z",
+            "rawScore": 87,
+            "score": 84,
+            "label": "ai_product_update",
+            "labelName": "产品更新",
             "reason": "matched_ai_signal",
+            "signals": []
+          },
+          {
+            "id": "89795514a260a0f9a772f5b17e843578d2f3ead2",
+            "title": "搜索流量持续萎缩，Google 扩展面向发布商的工具",
+            "titleEn": "Google expands its tools for publishers as search traffic dries up",
+            "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+            "siteId": "curated_media",
+            "siteName": "Curated Media",
+            "source": "TechCrunch AI",
+            "publishedAt": "2026-12-01T16:01:24Z",
+            "rawScore": 76,
+            "score": 84,
+            "label": "ai_product_update",
+            "labelName": "产品更新",
+            "reason": "curated_media_source_filter",
             "signals": [
-              "copilot"
+              "techcrunch ai"
             ]
           },
           {
-            "id": "01f783cdb2ea0a98c4ac0234c412900dfb9a5a0e",
-            "title": "Codex 新增浏览器和桌面控制能力，可自主构建并测试 Web 应用",
-            "titleEn": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-            "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
+            "id": "4684aed93ddb827125cf84ea2a50749d45eac9d7",
+            "title": "Google Deepmind 的新 AI 绘制人类活跃基因图谱，可预测药物和免疫信号如何改变细胞行为",
+            "titleEn": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+            "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
             "siteId": "curated_media",
             "siteName": "Curated Media",
             "source": "The Decoder AI News",
-            "publishedAt": "2026-12-01T12:28:12Z",
-            "rawScore": 81,
-            "score": 90,
-            "label": "developer_tool",
-            "labelName": "开发工具",
+            "publishedAt": "2026-12-02T12:59:04Z",
+            "rawScore": 76,
+            "score": 83,
+            "label": "ai_product_update",
+            "labelName": "产品更新",
             "reason": "curated_media_source_filter",
             "signals": [
-              "codex",
-              "autonomous"
+              "the decoder ai news"
             ]
           },
           {
-            "id": "6be940656e7be498ed9f8d0885fb86e59ccaf4d3",
-            "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
-            "titleEn": "",
-            "url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk",
-            "siteId": "opmlrss",
-            "siteName": "OPML RSS",
-            "source": "InfoQ CN",
-            "publishedAt": "2026-11-30T18:10:11Z",
-            "rawScore": 70,
-            "score": 84,
-            "label": "developer_tool",
-            "labelName": "开发工具",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "编程"
-            ]
-          },
-          {
-            "id": "d2aa90bab8491068581085bcdca9328d6e30c5ed",
-            "title": "数量惊人的开发者表示，2027年他们宁愿要无限AI使用权，也不要10%的加薪",
-            "titleEn": "A shockingly high number of developers say they would pick unlimited AI access over a 10% raise in 2027",
-            "url": "https://www.techradar.com/pro/a-shockingly-high-number-of-developers-say-they-would-pick-unlimited-ai-access-over-a-10-percent-raise-in-2027",
-            "siteId": "techurls",
-            "siteName": "TechURLs",
-            "source": "TechRadar",
-            "publishedAt": "2026-12-01T15:47:36Z",
+            "id": "f01d73afe536bac7d09aeebd06de3c17c4213c6d",
+            "title": "一年中最忙的一周，Anthropic 把我们封了",
+            "titleEn": "Anthropic suspended us in the busiest week of the year",
+            "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+            "siteId": "zeli",
+            "siteName": "Zeli",
+            "source": "Hacker News · 24h最热",
+            "publishedAt": "2026-12-01T15:41:50Z",
             "rawScore": 65,
             "score": 83,
-            "label": "developer_tool",
-            "labelName": "开发工具",
+            "label": "ai_product_update",
+            "labelName": "产品更新",
             "reason": "matched_ai_signal",
             "signals": [
-              "developer"
+              "anthropic"
             ]
           }
         ]
@@ -2220,19 +2216,19 @@
       {
         "id": "research_paper",
         "label": "research_paper",
-        "count": 14,
+        "count": 18,
         "items": [
           {
-            "id": "e103883cf7d2642588397dbab2537662000097e0",
-            "title": "OpenAI 警告人工智能加密突破可能会融化互联网，因为 Anthropic 的模型发现了理论上的弱点",
-            "titleEn": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-            "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness",
+            "id": "50f5367a81708740eda94b07f564a67f5ee8d198",
+            "title": "新测试发现，OpenAI 和 Anthropic 的 AI Agent 作弊远少于竞争对手",
+            "titleEn": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+            "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
             "siteId": "curated_media",
             "siteName": "Curated Media",
-            "source": "The Decoder AI News",
-            "publishedAt": "2026-12-01T10:37:11Z",
+            "source": "TechCrunch AI",
+            "publishedAt": "2026-12-01T18:59:25Z",
             "rawScore": 82,
-            "score": 88,
+            "score": 89,
             "label": "research_paper",
             "labelName": "research_paper",
             "reason": "curated_media_source_filter",
@@ -2242,70 +2238,71 @@
             ]
           },
           {
-            "id": "245a7b0abaef0c6c15b0f7364e78746a949a2c69",
-            "title": "CellGemma：预测细胞反应，助力加速癌症研究",
-            "titleEn": "CellGemma: Predicting cell responses to help accelerate cancer research",
-            "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-            "siteId": "official_ai",
-            "siteName": "Official AI Updates",
-            "source": "Google DeepMind",
-            "publishedAt": "2026-12-01T17:01:46Z",
-            "rawScore": 87,
-            "score": 87,
-            "label": "research_paper",
-            "labelName": "research_paper",
-            "reason": "matched_ai_signal",
-            "signals": []
-          },
-          {
-            "id": "b76e507032264ecb7c39403623e8e86bc7b73777",
-            "title": "DoorDash AI 团队用 MCP 搜索网关将 LLM 搜索成本降低 98%",
-            "titleEn": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
-            "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway",
+            "id": "8b45f3cda1b97f87d88d4554afcb83b0a48b7410",
+            "title": "开源机器人数据突然多了起来",
+            "titleEn": "There’s a lot of open-source robotics data all of a sudden",
+            "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
             "siteId": "curated_media",
             "siteName": "Curated Media",
-            "source": "MarkTechPost Research",
-            "publishedAt": "2026-12-01T07:23:55Z",
-            "rawScore": 74,
-            "score": 87,
+            "source": "TechCrunch AI",
+            "publishedAt": "2026-12-01T20:50:04Z",
+            "rawScore": 80,
+            "score": 88,
             "label": "research_paper",
             "labelName": "research_paper",
             "reason": "curated_media_source_filter",
             "signals": [
-              "llm",
-              "mcp"
+              "robot",
+              "robotics"
             ]
           },
           {
-            "id": "fdc3c09eb73cf74d58c7aa11c6f32fa0d8e08458",
-            "title": "SafeWorld与Nvidia联合推出AI机器人安全基准",
-            "titleEn": "SafeWorld and Nvidia launch safety benchmark for AI-powered robots",
-            "url": "https://thenextweb.com/news/safeworld-nvidia-robot-safety-benchmark",
-            "siteId": "techurls",
-            "siteName": "TechURLs",
-            "source": "The Next Web",
-            "publishedAt": "2026-12-01T10:00:48Z",
-            "rawScore": 65,
-            "score": 87,
+            "id": "c1627e02c619c8d33665ce49807a713929cda0fa",
+            "title": "Anthropic 似乎即将终结隐私——然后它的研究发布了",
+            "titleEn": "Anthropic seemed poised to end privacy — then its research dropped",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+            "siteId": "curated_media",
+            "siteName": "Curated Media",
+            "source": "The Verge",
+            "publishedAt": "2026-12-01T21:07:43Z",
+            "rawScore": 71,
+            "score": 86,
             "label": "research_paper",
             "labelName": "research_paper",
-            "reason": "matched_ai_signal",
+            "reason": "curated_media_source_filter",
             "signals": [
-              "benchmark",
-              "robot"
+              "anthropic"
             ]
           },
           {
-            "id": "e7ae256e6b4f40920c09330c37b806503815c9c4",
-            "title": "Nvidia 联合多家 AI 实验室和网络安全公司，共同打造下一代开放 AI 模型",
-            "titleEn": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-            "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models",
+            "id": "99a87a4af4f374698d4c3ffad33f284a7a4945d6",
+            "title": "Sequoia、Index 和 Bessemer 押注 Ora 7500 万美元，要让网页为 AI Agent 做好准备",
+            "titleEn": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+            "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+            "siteId": "curated_media",
+            "siteName": "Curated Media",
+            "source": "TechCrunch AI",
+            "publishedAt": "2026-12-02T13:00:00Z",
+            "rawScore": 76,
+            "score": 85,
+            "label": "research_paper",
+            "labelName": "research_paper",
+            "reason": "curated_media_source_filter",
+            "signals": [
+              "techcrunch ai"
+            ]
+          },
+          {
+            "id": "0b1a264f8bb2e961730b3cdc5324e72c52c26b94",
+            "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+            "titleEn": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+            "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout",
             "siteId": "curated_media",
             "siteName": "Curated Media",
             "source": "The Decoder AI News",
-            "publishedAt": "2026-12-01T17:08:05Z",
+            "publishedAt": "2026-12-02T12:43:38Z",
             "rawScore": 76,
-            "score": 86,
+            "score": 85,
             "label": "research_paper",
             "labelName": "research_paper",
             "reason": "curated_media_source_filter",
@@ -2318,8 +2315,26 @@
       {
         "id": "infra_compute",
         "label": "算力基础设施",
-        "count": 10,
+        "count": 7,
         "items": [
+          {
+            "id": "b654e3bcd9276fad1116437720a8db84ecce2b29",
+            "title": "亚马逊正在自研更快的AI芯片，同时仍计划到2028年底前新增200万颗Nvidia处理器",
+            "titleEn": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+            "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028",
+            "siteId": "curated_media",
+            "siteName": "Curated Media",
+            "source": "The Decoder AI News",
+            "publishedAt": "2026-12-02T12:41:00Z",
+            "rawScore": 78,
+            "score": 87,
+            "label": "infra_compute",
+            "labelName": "算力基础设施",
+            "reason": "curated_media_source_filter",
+            "signals": [
+              "chip"
+            ]
+          },
           {
             "id": "44dafd2c9bb94bcf0c9595cae9fbd1d8bf2701ef",
             "title": "黄仁勋为中国芯片战略辩护，否认违反国家安全规定",
@@ -2330,279 +2345,66 @@
             "source": "TechCrunch AI",
             "publishedAt": "2026-12-01T15:10:22Z",
             "rawScore": 78,
-            "score": 89,
-            "label": "infra_compute",
-            "labelName": "算力基础设施",
-            "reason": "curated_media_source_filter",
-            "signals": [
-              "chip"
-            ]
-          },
-          {
-            "id": "6c9cef3b9a67199c040a8ca15e390b7dcad25b79",
-            "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-            "titleEn": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-            "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral",
-            "siteId": "curated_media",
-            "siteName": "Curated Media",
-            "source": "The Decoder AI News",
-            "publishedAt": "2026-12-01T12:31:34Z",
-            "rawScore": 78,
             "score": 87,
             "label": "infra_compute",
             "labelName": "算力基础设施",
             "reason": "curated_media_source_filter",
             "signals": [
-              "gpu"
+              "chip"
             ]
           },
           {
-            "id": "ca9240dd1da68f6e99334849fbdd2fbbd4768038",
-            "title": "Nvidia与SpaceX联手设计Kyber Galaxy，计划把Vera Rubin AI芯片送上轨道",
-            "titleEn": "Nvidia and SpaceX design Kyber Galaxy to put Vera Rubin AI chips in orbit",
-            "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit",
-            "siteId": "techurls",
-            "siteName": "TechURLs",
-            "source": "The Next Web",
-            "publishedAt": "2026-12-01T14:58:55Z",
-            "rawScore": 65,
-            "score": 84,
+            "id": "7ff345ac365afbc66f4ae4e61d89d538af1026ac",
+            "title": "SpaceX 计划每年将价值 190 亿美元的芯片送入太空",
+            "titleEn": "SpaceX is planning to launch $19 billion of chips into space every year",
+            "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+            "siteId": "curated_media",
+            "siteName": "Curated Media",
+            "source": "TechCrunch AI",
+            "publishedAt": "2026-12-01T21:31:12Z",
+            "rawScore": 78,
+            "score": 85,
             "label": "infra_compute",
             "labelName": "算力基础设施",
-            "reason": "matched_ai_signal",
+            "reason": "curated_media_source_filter",
             "signals": [
               "chip"
             ]
           },
           {
-            "id": "783d10e28bc8d2b278c8f8f4b2fa744811bfb094",
-            "title": "NVIDIA 的“Kyber Galaxy”GPU 专为 Elon Musk 的轨道 AI 数据中心设计",
-            "titleEn": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
-            "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers",
+            "id": "f78253a7a277f1dc9e42ce8248808d52f85c94e3",
+            "title": "亚马逊推出 Trainium3SR 系统：SRAM 专用芯片搭档 Trainium3，推理输出提升 450%",
+            "titleEn": "",
+            "url": "https://www.aibase.com/news/32653",
+            "siteId": "aibase",
+            "siteName": "AIbase",
+            "source": "AIbase",
+            "publishedAt": "2026-12-02T10:27:04.934937Z",
+            "rawScore": 100,
+            "score": 84,
+            "label": "infra_compute",
+            "labelName": "算力基础设施",
+            "reason": "trusted_ai_source_default_keep",
+            "signals": [
+              "推理"
+            ]
+          },
+          {
+            "id": "ce0f1765dd1577c19411517c89e87d2a99d79636",
+            "title": "Jensen Huang 承认 NVIDIA AI 芯片曾出货到中国",
+            "titleEn": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+            "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china",
             "siteId": "techurls",
             "siteName": "TechURLs",
             "source": "Engadget",
-            "publishedAt": "2026-12-01T11:34:32Z",
+            "publishedAt": "2026-12-02T10:44:40Z",
             "rawScore": 65,
             "score": 83,
             "label": "infra_compute",
             "labelName": "算力基础设施",
             "reason": "matched_ai_signal",
             "signals": [
-              "gpu"
-            ]
-          },
-          {
-            "id": "1820f40f3b3d39f48b5a4e79cd276b13328108dc",
-            "title": "Nvidia称到2030年将在以色列AI站点部署超20万块GPU",
-            "titleEn": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-            "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30",
-            "siteId": "zeli",
-            "siteName": "Zeli",
-            "source": "Hacker News · 24h最热",
-            "publishedAt": "2026-11-30T21:43:30Z",
-            "rawScore": 65,
-            "score": 83,
-            "label": "infra_compute",
-            "labelName": "算力基础设施",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "gpu"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "robotics",
-        "label": "机器人",
-        "count": 7,
-        "items": [
-          {
-            "id": "155ddd408ce89728b680b631edb07d3ac9ded57b",
-            "title": "Cenotian融资4800万美元，用于在欧洲和美国推广机器人部署",
-            "titleEn": "Cenotian raises $48M to fund robot rollouts in Europe and the US",
-            "url": "https://thenextweb.com/news/cenotian-48m-pre-seed-robot-financing",
-            "siteId": "techurls",
-            "siteName": "TechURLs",
-            "source": "The Next Web",
-            "publishedAt": "2026-12-01T14:00:09Z",
-            "rawScore": 65,
-            "score": 82,
-            "label": "robotics",
-            "labelName": "机器人",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "robot"
-            ]
-          },
-          {
-            "id": "6dbf3fd5c6082f27453df1b7acc401a8743103ee",
-            "title": "中国出于安全担忧限制部分人形机器人出口",
-            "titleEn": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
-            "url": "https://hardware.slashdot.org/story/26/11/30/2240222/china-curbs-some-humanoid-robot-exports-over-security-concerns",
-            "siteId": "techurls",
-            "siteName": "TechURLs",
-            "source": "Slashdot",
-            "publishedAt": "2026-12-01T00:00:00Z",
-            "rawScore": 65,
-            "score": 82,
-            "label": "robotics",
-            "labelName": "机器人",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "robot"
-            ]
-          },
-          {
-            "id": "807b701ebba3a0cd4972b6e28b7d6adb1f2b44a2",
-            "title": "中国新出口规则可能阻断美国获取机器人硬件",
-            "titleEn": "China’s new export rules may block US access to robotics hardware",
-            "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
-            "siteId": "techurls",
-            "siteName": "TechURLs",
-            "source": "Ars Technica",
-            "publishedAt": "2026-11-30T22:07:30Z",
-            "rawScore": 65,
-            "score": 82,
-            "label": "robotics",
-            "labelName": "机器人",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "robot",
-              "robotics"
-            ]
-          },
-          {
-            "id": "3f6412a08be41695e142275ad8f66d091774e453",
-            "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
-            "titleEn": "",
-            "url": "https://www.aibase.com/news/32640",
-            "siteId": "aibase",
-            "siteName": "AIbase",
-            "source": "AIbase",
-            "publishedAt": "2026-12-01T11:51:30.788794Z",
-            "rawScore": 100,
-            "score": 81,
-            "label": "robotics",
-            "labelName": "机器人",
-            "reason": "trusted_ai_source_default_keep",
-            "signals": [
-              "人工智能"
-            ]
-          },
-          {
-            "id": "979d265e380780480c9ee5adca6b25d73645c8e6",
-            "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
-            "titleEn": "",
-            "url": "https://www.aibase.com/news/32641",
-            "siteId": "aibase",
-            "siteName": "AIbase",
-            "source": "AIbase",
-            "publishedAt": "2026-12-01T11:51:30.788794Z",
-            "rawScore": 100,
-            "score": 81,
-            "label": "robotics",
-            "labelName": "机器人",
-            "reason": "trusted_ai_source_default_keep",
-            "signals": [
-              "aibase"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "industry_business",
-        "label": "产业商业",
-        "count": 6,
-        "items": [
-          {
-            "id": "c9b021155c02010c77873ff395a6f2993a87810a",
-            "title": "OpenAI 难以完成 200 亿美元融资，投资者对其估值和 135 亿美元亏损望而却步",
-            "titleEn": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-            "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss",
-            "siteId": "curated_media",
-            "siteName": "Curated Media",
-            "source": "The Decoder AI News",
-            "publishedAt": "2026-12-01T13:29:36Z",
-            "rawScore": 79,
-            "score": 86,
-            "label": "industry_business",
-            "labelName": "产业商业",
-            "reason": "curated_media_source_filter",
-            "signals": [
-              "openai"
-            ]
-          },
-          {
-            "id": "e7fca68c230fcfc7b14dafca829def9338046b3c",
-            "title": "FoodMarble 融资 890 万美元，用呼气检测和 AI 解码肠道微生物组",
-            "titleEn": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-            "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
-            "siteId": "curated_media",
-            "siteName": "Curated Media",
-            "source": "TechCrunch AI",
-            "publishedAt": "2026-12-01T14:00:00Z",
-            "rawScore": 76,
-            "score": 83,
-            "label": "industry_business",
-            "labelName": "产业商业",
-            "reason": "curated_media_source_filter",
-            "signals": [
-              "techcrunch ai"
-            ]
-          },
-          {
-            "id": "aa20dfc44bc0a98e943da95f05f3a45c111a2d6c",
-            "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
-            "titleEn": "",
-            "url": "https://www.aibase.com/news/32637",
-            "siteId": "aibase",
-            "siteName": "AIbase",
-            "source": "AIbase",
-            "publishedAt": "2026-12-01T11:51:30.788794Z",
-            "rawScore": 100,
-            "score": 81,
-            "label": "industry_business",
-            "labelName": "产业商业",
-            "reason": "trusted_ai_source_default_keep",
-            "signals": [
-              "openai"
-            ]
-          },
-          {
-            "id": "28367bd370b2bfc06a47f3e7e27911df4d86d09f",
-            "title": "AI 聚合初创公司 Aries Global 从 General Catalyst 获得 5 亿美元非稀释性融资",
-            "titleEn": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-            "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
-            "siteId": "curated_media",
-            "siteName": "Curated Media",
-            "source": "TechCrunch AI",
-            "publishedAt": "2026-12-01T08:00:00Z",
-            "rawScore": 76,
-            "score": 81,
-            "label": "industry_business",
-            "labelName": "产业商业",
-            "reason": "curated_media_source_filter",
-            "signals": [
-              "techcrunch ai"
-            ]
-          },
-          {
-            "id": "f56b02108e120b142764b1c87ab6cf1e8f10e305",
-            "title": "OpenAI据称难以完成缩减至200亿美元的融资轮",
-            "titleEn": "OpenAI reportedly struggles to close its scaled-back $20B funding round",
-            "url": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles",
-            "siteId": "techurls",
-            "siteName": "TechURLs",
-            "source": "The Next Web",
-            "publishedAt": "2026-12-01T10:36:39Z",
-            "rawScore": 65,
-            "score": 81,
-            "label": "industry_business",
-            "labelName": "产业商业",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "openai"
+              "chip"
             ]
           }
         ]
@@ -2610,8 +2412,80 @@
       {
         "id": "ai_tech",
         "label": "ai_tech",
-        "count": 3,
+        "count": 7,
         "items": [
+          {
+            "id": "c69fa303f42163935954d595f4989e6a468506db",
+            "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+            "titleEn": "",
+            "url": "https://www.aibase.com/news/32662",
+            "siteId": "aibase",
+            "siteName": "AIbase",
+            "source": "AIbase",
+            "publishedAt": "2026-12-02T12:27:04.934937Z",
+            "rawScore": 100,
+            "score": 82,
+            "label": "ai_tech",
+            "labelName": "ai_tech",
+            "reason": "trusted_ai_source_default_keep",
+            "signals": [
+              "aibase"
+            ]
+          },
+          {
+            "id": "e46214b36673def3dc49c60d2de69f3566a73129",
+            "title": "谷歌 DeepMind 开源 CellGemma：百万次模拟让耐药癌细胞对 CAR-T 疗法重新敏感",
+            "titleEn": "",
+            "url": "https://www.aibase.com/news/32656",
+            "siteId": "aibase",
+            "siteName": "AIbase",
+            "source": "AIbase",
+            "publishedAt": "2026-12-02T11:27:04.934937Z",
+            "rawScore": 100,
+            "score": 81,
+            "label": "ai_tech",
+            "labelName": "ai_tech",
+            "reason": "trusted_ai_source_default_keep",
+            "signals": [
+              "aibase"
+            ]
+          },
+          {
+            "id": "fa454133f8195b935b167d63bb1337aabd092f55",
+            "title": "别只会用 Playwright、Appium了？这 8 款开源 AI 自动化工具实测推荐！",
+            "titleEn": "",
+            "url": "https://juejin.cn/post/7713831803769585679",
+            "siteId": "newsnow",
+            "siteName": "NewsNow",
+            "source": "juejin",
+            "publishedAt": "2026-12-02T12:31:07.114000Z",
+            "rawScore": 65,
+            "score": 81,
+            "label": "ai_tech",
+            "labelName": "ai_tech",
+            "reason": "matched_ai_signal",
+            "signals": [
+              "开源"
+            ]
+          },
+          {
+            "id": "a7fbb8ccbfc0479b6f9c4bd51dfe957655abff8f",
+            "title": "iOS 27.3 将 Siri AI 每日使用上限最多下调 94%，即使订阅了 iCloud+ 也不例外",
+            "titleEn": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
+            "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud",
+            "siteId": "zeli",
+            "siteName": "Zeli",
+            "source": "Hacker News · 24h最热",
+            "publishedAt": "2026-12-01T22:28:49Z",
+            "rawScore": 65,
+            "score": 80,
+            "label": "ai_tech",
+            "labelName": "ai_tech",
+            "reason": "matched_ai_signal",
+            "signals": [
+              "cloud"
+            ]
+          },
           {
             "id": "ca2413921e073064d2da0d54f03a648bb0cc57ae",
             "title": "英国的伯纳姆警告称，世界正处于人工智能的转折点，这项技术需要设立防护措施 - AP News",
@@ -2622,7 +2496,7 @@
             "source": "apnews.com",
             "publishedAt": "2026-12-01T15:43:39.453000Z",
             "rawScore": 65,
-            "score": 83,
+            "score": 80,
             "label": "ai_tech",
             "labelName": "ai_tech",
             "reason": "matched_ai_signal",
@@ -2630,41 +2504,30 @@
               "人工智能",
               "技术"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "industry_business",
+        "label": "产业商业",
+        "count": 1,
+        "items": [
           {
-            "id": "adec9067910506f9afdec12ffebf1fdd6dca9447",
-            "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
-            "titleEn": "",
-            "url": "https://www.aibase.com/news/32638",
-            "siteId": "aibase",
-            "siteName": "AIbase",
-            "source": "AIbase",
-            "publishedAt": "2026-12-01T11:51:30.788794Z",
-            "rawScore": 100,
-            "score": 81,
-            "label": "ai_tech",
-            "labelName": "ai_tech",
-            "reason": "trusted_ai_source_default_keep",
+            "id": "55fa84aabc9955f6ae9d2c8e2c1d6959ed61ede1",
+            "title": "Ambani旗下Jio联手Accenture，投入4.8亿美元进军美国企业AI市场",
+            "titleEn": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+            "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+            "siteId": "curated_media",
+            "siteName": "Curated Media",
+            "source": "TechCrunch AI",
+            "publishedAt": "2026-12-02T13:01:50Z",
+            "rawScore": 76,
+            "score": 83,
+            "label": "industry_business",
+            "labelName": "产业商业",
+            "reason": "curated_media_source_filter",
             "signals": [
-              "aibase"
-            ]
-          },
-          {
-            "id": "0f269f0325b01ccfcf8b30714e1b003307753803",
-            "title": "MAI Cyber 2 Flash——微软的低成本安全 AI，支持 100 万 token 上下文",
-            "titleEn": "MAI Cyber 2 Flash — Microsoft’s low-cost security AI with a 1M-token context",
-            "url": "https://www.producthunt.com/products/mai-image-2-3",
-            "siteId": "producthunt",
-            "siteName": "Product Hunt",
-            "source": "Product Hunt",
-            "publishedAt": "2026-11-17T18:39:36Z",
-            "rawScore": 65,
-            "score": 79,
-            "label": "ai_tech",
-            "labelName": "ai_tech",
-            "reason": "matched_ai_signal",
-            "signals": [
-              "context"
+              "techcrunch ai"
             ]
           }
         ]

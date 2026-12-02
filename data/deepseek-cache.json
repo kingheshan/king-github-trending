@@ -4128,17 +4128,17 @@
     },
     "repo:cathrynlavery/diagram-design": {
       "type": "repo-insight",
-      "hash": "0fed304787ff630b3d19569d",
+      "hash": "d5f05efdc7fea5609856423a",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-11-23T22:17:32.820Z",
+      "generatedAt": "2026-12-02T22:02:27.064Z",
       "value": {
-        "summaryZh": "这是一个面向 AI 编码工具编辑图表排版技能包，支持 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 与 Pi。它提供 52 种图表类型，输出自包含 HTML + SVG，可直接在浏览器打开或嵌入文档，无需外部依赖。设计风格强调编辑级排版：克制配色、清晰层级、无阴影、拒绝 Mermaid 式粗糙自动图。适合技术写作者、产品经理、架构师和需要频繁产出高质量示意图的开发者，尤其适合已在 AI 编程助手里工作、希望一句话生成可交付图表的人。",
+        "summaryZh": "这是一个面向 AI 编程助手的图表设计技能包，为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi 等工具提供 54 种编辑风格图表规范。它直接产出自包含的 HTML + SVG，不依赖外部库，也不要阴影等装饰，刻意避开 Mermaid 默认样式带来的粗糙感。适合需要在文档、博客、技术方案中快速生成克制、专业排版图表的开发者与写作者。",
         "scenarios": [
-          "为技术博客或架构文档快速生成风格统一的流程图、时序图和系统拓扑图",
-          "在 Claude Code 或 Cursor 中让 AI 根据需求直接产出可交付的 HTML/SVG 图表并嵌入项目文档",
-          "产品经理整理需求说明时批量生成结构清晰、排版克制的业务流程图与关系图"
+          "在 README 或技术博客中插入架构图、流程图时，用它替代手写 SVG，并避开 Mermaid 默认样式。",
+          "为团队统一文档配图风格，让不同 AI agent 批量产出排版一致、无多余装饰的图示。",
+          "制作方案汇报或白皮书时，生成可直接嵌入网页、无需外部依赖的自包含 HTML 图表。"
         ],
-        "agentInstallPrompt": "请在当前工作区安装并试跑 cathrynlavery/diagram-design：先克隆 https://github.com/cathrynlavery/diagram-design 到临时目录，阅读 README，确认它作为技能/提示包如何接入当前 AI 编码工具（如 Claude Code、Cursor 或 Copilot）。然后按文档把技能文件放入正确位置，保持原有目录结构。接着用它生成一个示例：一张展示“客户端 → API 网关 → 服务 → 数据库”的系统架构图，输出为自包含 HTML + SVG，风格遵循项目规范（编辑级排版、无阴影、不使用 Mermaid）。最后在浏览器打开验证渲染效果，并向我汇报安装路径、改动文件和示例文件位置。"
+        "agentInstallPrompt": "请将 https://github.com/cathrynlavery/diagram-design 克隆到本地，先完整阅读 README 和目录结构，确认它作为 AI coding agent 技能或提示包的安装方式（例如放入 .claude/skills、.cursor/rules 或当前 agent 对应的配置目录），按说明完成安装。然后用其中一种图表类型，为「三层 Web 应用架构」生成一张自包含的 HTML + SVG 图，保存到 diagrams/web-arch.html，并检查：无外部依赖、无阴影、字体与留白符合编辑风格排版。"
       }
     },
     "repo:macro-inc/macro": {
@@ -8018,17 +8018,17 @@
     },
     "repo:cheaper-inference/OmniRoute": {
       "type": "repo-insight",
-      "hash": "7823f0849510c60f93c7f2e5",
+      "hash": "c45a1a6945cab124271b871b",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-10-22T22:01:03.884Z",
+      "generatedAt": "2026-12-02T22:02:38.062Z",
       "value": {
-        "summaryZh": "OmniRoute 是 MIT 开源 AI 网关，单端点聚合 375 家提供商、1400+ 模型（含免费源），覆盖 Claude、GPT、Gemini 等。兼容 Claude Code、Cursor、Cline、Copilot，提供配额感知自动回退与 token 压缩，支持 MCP/A2A 和 PWA。适合统一多模型接入、控制成本、减少配额中断的开发者与团队。",
+        "summaryZh": "OmniRoute 是一个免费开源的 MIT 许可 AI 网关，通过统一的 OpenAI 兼容端点接入 375 家服务商、1400+ 模型，并提供智能路由、额度感知自动降级、缓存与 token 压缩，以降低调用成本。它可直接对接 Claude Code、Codex、Cursor、Cline 与 Copilot，无需改动现有客户端代码。适合需要多模型冗余、想控制 API 账单的独立开发者与团队，以及想给现有工具加一层统一代理层的工程师。",
         "scenarios": [
-          "在 Claude Code、Cursor、Cline 等编码工具中配置单一兼容端点，按任务切换或自动回退到免费/低价模型。",
-          "为多模型应用统一网关层，集中管理 API Key、配额、限流与故障回退，降低供应商锁定。",
-          "在 token 成本敏感的长上下文或高频 Agent 工作流中启用压缩与配额感知路由，控制预算并保持可用性。"
+          "已有 Claude Code、Cursor 或 Cline 等编码工具，希望只改一个 base URL 就接入多家模型并自动切换备用服务商",
+          "为团队搭建统一 AI 出口，集中管理各服务商 API Key、监控额度消耗并做故障降级",
+          "在多模型间做成本优化试验，用缓存与 token 压缩压低高频重复请求的账单"
         ],
-        "agentInstallPrompt": "请帮我本地试跑 OmniRoute：先阅读 https://github.com/cheaper-inference/OmniRoute 的 README 与安装说明，确认 Node/TypeScript 版本和所需环境变量；克隆仓库并安装依赖，按文档启动网关或桌面/PWA 版本；用示例配置一个模型提供商并验证统一端点可调用；最后给出启动命令、配置文件位置、验证结果和常见问题。不要提交任何 API Key 或密钥。"
+        "agentInstallPrompt": "请帮我本地跑通 OmniRoute 这个开源 AI 网关：先克隆 https://github.com/cheaper-inference/OmniRoute 并阅读 README，确认 Node 与包管理器版本要求；然后安装依赖、复制示例环境变量文件并说明需要填哪些服务商的 API Key；启动开发服务，用 curl 调用 /v1/models 与一次 /v1/chat/completions 验证 OpenAI 兼容端点可用；最后告诉我如何把 Cursor 或 Claude Code 的 base URL 指向本地网关，以及配置智能路由和降级策略的位置。遇到报错请给出修复步骤。"
       }
     },
     "repo:storytold/photocraft": {
@@ -9100,17 +9100,17 @@
     },
     "repo:kajisho5/ffmpeg-skill": {
       "type": "repo-insight",
-      "hash": "873b59b4ccc57e529885abf7",
+      "hash": "1964011c89f52a0100340416",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-11-16T22:55:33.347Z",
+      "generatedAt": "2026-12-02T22:02:32.560Z",
       "value": {
-        "summaryZh": "ffmpeg-skill 是面向编程智能体的本地视频编辑工具集，把 FFmpeg 封装成 42 个带有机器可读接口约定的工具，并提供 MCP 服务器，可直接接入 Claude Code、Cursor、Codex。它支持剪切、字幕、改画幅、响度标准化以及各平台导出，全程在本地运行，无需云服务与 API 密钥。适合希望让 AI 代理自动化完成视频处理的开发者、内容创作者与剪辑自动化团队。",
+        "summaryZh": "面向编码代理的本地视频编辑技能包，把 41 个 FFmpeg 工具封装成机器可读契约与 MCP 服务器，可在 Claude Code、Cursor、Codex 中直接调用，完成剪切、字幕、重构图、响度归一与各平台导出。全程本地运行，无需云服务或 API Key，安装轻量、参数明确，适合想让 AI 代理自动处理视频的开发者、内容创作者与自动化团队。",
         "scenarios": [
-          "让 Claude Code 或 Cursor 读取本地素材，按时间码自动剪切片段，并批量导出为竖屏短视频。",
-          "为口播或教程视频自动生成字幕、统一响度，并压制到 B 站、YouTube、抖音等平台规定的规格。",
-          "在没有网络或不便使用云端服务的 CI 与本地环境中，通过 MCP 工具链批量处理视频，免去密钥管理与上传成本。"
+          "批量短视频剪辑与多平台尺寸导出",
+          "为录屏或播客自动生成字幕并统一响度",
+          "在本地脚本或 CI 中让代理自动完成视频预处理"
         ],
-        "agentInstallPrompt": "请在本地克隆 https://github.com/kajisho5/ffmpeg-skill ，用 Python 虚拟环境安装依赖，并确认系统已安装 ffmpeg；然后按仓库的 MCP 配置说明把它接入当前编辑器（Claude Code、Cursor 或 Codex），列出可用的 42 个工具及其参数约定；接着用一个测试视频执行：截取 00:00:10 到 00:00:25 的片段、生成字幕、输出 1080x1920 竖屏版本到 ./out 目录，最后汇报执行过的命令、产物路径和遇到的问题。"
+        "agentInstallPrompt": "请克隆 https://github.com/kajisho5/ffmpeg-skill，阅读 README、依赖与 MCP 配置说明，在本地 Python 环境安装依赖并启动 MCP 服务器；先运行自带示例或最小 FFmpeg 命令，验证 41 个工具契约可用，再用一条短视频试跑剪切、字幕和平台导出，记录配置、命令与排错步骤。"
       }
     },
     "repo:QwenLM/qwen-code": {
