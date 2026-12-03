@@ -1458,17 +1458,17 @@
     },
     "repo:mvanhorn/last30days-skill": {
       "type": "repo-insight",
-      "hash": "e75df4f3668b64af9e1a82cd",
+      "hash": "c2e7aacc3ab350bf2480513f",
       "model": "deepseek-v4-flash",
-      "generatedAt": "2026-06-07T22:01:09.013Z",
+      "generatedAt": "2026-12-03T22:09:19.515Z",
       "value": {
-        "summaryZh": "该项目是一个AI代理技能，能够跨Reddit、X（推特）、YouTube、Hacker News、Polymarket及整个网络搜索任何主题，并综合生成有依据的摘要。亮点在于多源信息聚合与自动摘要，适合需要快速获取跨平台观点汇总的研究人员、内容创作者和市场分析师。使用Python编写，易于集成到AI工作流中。",
+        "summaryZh": "这是一个面向 AI Agent 的社交搜索技能包，用 Python 实现，可让智能体围绕任意话题，在近 30 天窗口内并行检索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等 15+ 个信息源，汇总真实用户讨论、热度与预测市场信号，并输出结构化研究结论。亮点是把多平台社媒调研封装成可直接安装的 agent skill，省去逐个平台手动搜索。适合趋势研究的产品经理与投研人员。",
         "scenarios": [
-          "市场趋势分析：快速搜集Reddit、X等平台对某新产品的用户反馈，生成综合摘要。",
-          "热点事件追踪：从Hacker News和Polymarket获取技术评论与预测，形成事件进展报告。",
-          "内容创作调研：为视频或文章收集YouTube、Reddit等不同视角的素材，生成结构化摘要。"
+          "产品立项或市场调研前，快速摸清某话题在 Reddit 与 X 上的真实吐槽、需求与争议点，形成带来源链接的结论。",
+          "内容创作与选题策划时，抓取 YouTube、TikTok 近 30 天的高互动内容，判断哪些话题正在升温或已过峰。",
+          "技术趋势与舆情监控时，结合 Hacker News 讨论与 Polymarket 预测市场概率，跟踪事件走向与开发者情绪变化。"
         ],
-        "agentInstallPrompt": "首先，克隆仓库：git clone https://github.com/mvanhorn/last30days-skill.git && cd last30days-skill。然后安装依赖：pip install -r requirements.txt。设置必要的API密钥（如OpenAI、Reddit、Twitter等），通常在.env文件中配置。最后运行示例：python main.py --topic 'your topic'。如需自定义，可修改配置或调用核心函数。"
+        "agentInstallPrompt": "请帮我安装并试跑 mvanhorn/last30days-skill：先把仓库克隆到本地（git clone https://github.com/mvanhorn/last30days-skill），阅读 README 与技能说明文件，按文档完成 Python 依赖安装并配置所需 API Key 与环境变量；随后以「AI 编程助手」为话题做一次近 30 天跨平台检索，覆盖 Reddit、X、YouTube、Hacker News，输出带来源链接的要点摘要与热度判断。若缺少密钥，请先列出必须配置的环境变量清单，并给出一个最小可运行示例供我先验证流程。"
       }
     },
     "repo:opencv/opencv": {
@@ -9396,6 +9396,36 @@
           "自动生成和修改 JSON Canvas 白板，把散落的笔记、任务和想法整理成可视化思维导图或项目看板。"
         ],
         "agentInstallPrompt": "请在这个工作区安装并试跑 GitHub 仓库 obsidianmd/obsidian-skills：先 git clone https://github.com/obsidianmd/obsidian-skills 到临时目录，阅读 README 与所有 SKILL.md，弄清它支持哪些 Obsidian 与开放格式（Markdown、Bases、JSON Canvas）操作；然后把技能文件按仓库说明安装到当前 agent 的技能目录（如 .claude/skills），保持原有目录结构。接着新建一个测试用 Obsidian 库目录，按技能规范创建一篇带 Frontmatter 和双链的 Markdown 笔记、一个 Bases 视图文件和一个 JSON Canvas 白板，验证格式合法，最后汇报安装路径、可用技能清单和试跑结果。"
+      }
+    },
+    "repo:jiwoochris/artex-global": {
+      "type": "repo-insight",
+      "hash": "98bdfc22eb10a39f70dd314b",
+      "model": "deepseek-v4-flash",
+      "generatedAt": "2026-12-03T22:09:25.181Z",
+      "value": {
+        "summaryZh": "ARTEX 全球版的 Go 语言实现，基于 LLM 多智能体协作，自动完成侦察、漏洞验证与渗透测试流程编排。默认英文界面，可切换韩、中、西、日五语，方便跨国安全团队协作；项目源自上游 Autumn-27/ARTEX，采用 AGPL-3.0 协议。适合红队、蓝队与安全研究者，在授权范围内做防御性检测与验证，严禁未授权攻击。",
+        "scenarios": [
+          "授权红队演练中，由多个智能体自动完成资产侦察、漏洞验证与报告初稿生成。",
+          "企业蓝队用于检验检测规则及告警覆盖度：在隔离靶场中复现攻击链并核对日志。",
+          "安全教学与研究：在本地实验环境比较不同 LLM 驱动的渗透推理过程与工具调用表现。"
+        ],
+        "agentInstallPrompt": "请在本机隔离环境（Docker 或专用靶场虚拟机）中试运行 ARTEX 全球版：先执行 git clone https://github.com/jiwoochris/artex-global，并阅读 README 与 AGPL-3.0 许可说明；确认已安装 Go 1.21+ 和 git，再执行 go mod download 与 go build ./... 验证编译；按文档配置 LLM API Key 等环境变量（写入 .env 且不要提交），将默认语言切换为中文并核对多语言配置是否生效；仅在明确授权的测试目标上启动一次最小化任务（例如单主机侦察），把执行命令、日志与报错整理到 run-log.md，最后总结依赖项、配置要点与可扩展方向。"
+      }
+    },
+    "repo:Jakeschincariol/replica-skill": {
+      "type": "repo-insight",
+      "hash": "313689a8a8106a48326cad0f",
+      "model": "deepseek-v4-flash",
+      "generatedAt": "2026-12-03T22:09:28.847Z",
+      "value": {
+        "summaryZh": "replica-skill 是一套面向 Claude 的免费技能集合，共 11 个，用 Python 编写并采用 MIT 许可。它把“克隆任意应用”拆成一条可复用流程：先逆向分析目标产品的功能、交互与架构，再按需重建可运行的参考实现，随后自动跑测试找出 Bug，最后针对用户抱怨的痛点做针对性改进。适合独立开发者、产品经理，以及需要做竞品拆解、快速验证想法或搭建 MVP 原型的小团队。",
+        "scenarios": [
+          "拆解一款竞品 App，逆向梳理其核心功能模块与交互流程，输出可执行的技术拆解报告",
+          "基于目标应用快速重建可运行的参考实现，用于内部演示、MVP 验证或技术选型对比",
+          "对自研或克隆项目自动生成测试用例并排查缺陷，再按用户反馈的痛点迭代改进体验"
+        ],
+        "agentInstallPrompt": "请帮我在本地跑通 Jakeschincariol/replica-skill：先 git clone https://github.com/Jakeschincariol/replica-skill 并进入目录，阅读 README 与 skills 目录，列出这 11 个技能各自的作用和调用方式；然后创建 Python 虚拟环境、按依赖文件安装依赖并确认版本要求；接着挑选一个与“逆向分析并重建目标应用”最相关的技能，说明它需要哪些输入（目标应用、技术栈、输出目录等），并用一个示例应用做一次最小化试跑，把每一步命令、遇到的报错与修复方式都记录下来，最后给出可复用的完整操作清单。"
       }
     }
   }
